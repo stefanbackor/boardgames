@@ -3,8 +3,10 @@ import { PLAYER_DISTRIBUTION } from '@/constants/playerDistribution'
 import type { Team } from '@/constants'
 import type { NightItem } from '@/hooks/useNightItems'
 import { isTeamOnPaper, type ScriptView } from '@/utils/scriptView'
+import type { TokenSource } from '@/utils/tokenInventory'
 import { PdfNightPage } from './PdfNightPage'
 import { PdfTeamSection } from './PdfTeamSection'
+import { PdfTokenInventory } from './PdfTokenInventory'
 import { cssPx, registerFonts, styles } from './pdfStyles'
 
 /** Everything the PDF draws, already resolved and translated */
@@ -25,6 +27,10 @@ export interface ScriptPdfData {
     minions: string
     demons: string
     teams: Record<Team, string>
+    tokens: string
+    characterTokens: string
+    reminderTokens: string
+    tokenSources: Record<TokenSource, string>
   }
 }
 
@@ -101,6 +107,7 @@ function ScriptDocument({ data }: ScriptDocumentProps) {
           <PdfTeamSection key={teamView.team} teamView={teamView} data={data} />
         ))}
         <PlayerTable labels={labels} />
+        <PdfTokenInventory data={data} />
       </Page>
 
       <PdfNightPage

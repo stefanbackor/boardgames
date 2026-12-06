@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { useFirstNightItems, useOtherNightItems } from '@/hooks/useNightItems'
 import { useTeamLabels } from '@/hooks/useTeamLabels'
+import { useTokenSourceLabels } from '@/hooks/useTokenSourceLabels'
 import { useDisplayOptionsStore } from '@/stores/displayOptionsStore'
 import { sendEvent } from '@/utils/analytics'
 import type { ScriptPdfData } from '@/components/pdf/ScriptPdfDocument'
@@ -38,6 +39,7 @@ export function useScriptPdf({
   const { t } = useTranslation()
   const { t: tContent } = useTranslation('content')
   const teamLabels = useTeamLabels()
+  const tokenSources = useTokenSourceLabels()
   const firstNightItems = useFirstNightItems(view?.roles ?? [])
   const otherNightItems = useOtherNightItems(view?.roles ?? [])
   const showEnglishNames = useDisplayOptionsStore(
@@ -70,6 +72,10 @@ export function useScriptPdf({
         fabled: teamLabels.fabled.label,
         loric: teamLabels.loric.label,
       },
+      tokens: t('Tokens'),
+      characterTokens: t('Character tokens'),
+      reminderTokens: t('Reminder tokens'),
+      tokenSources,
     },
   }
 
