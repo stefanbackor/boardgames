@@ -15,7 +15,7 @@ export const jinxesCs: Array<Jinx> = [
       {
         id: 'boffin',
         reason:
-          'Pokud má Alchymista schopnost Boffina, Alchymista se nedozví, jakou schopnost má Démon.',
+          'Pokud má Alchymista schopnost Vědátora, Alchymista se nedozví, jakou schopnost má Démon.',
       },
       {
         id: 'marionette',
@@ -30,7 +30,7 @@ export const jinxesCs: Array<Jinx> = [
       {
         id: 'organgrinder',
         reason:
-          'Pokud má Alchymista schopnost Cvičitele opic, Cvičitel opic je ve hře. Pokud jsou oba střízliví, oba jsou opilí.',
+          'Pokud má Alchymista schopnost Flašinetáře, Flašinetář je ve hře. Pokud jsou oba střízliví, oba jsou opilí.',
       },
       {
         id: 'spy',
@@ -96,12 +96,12 @@ export const jinxesCs: Array<Jinx> = [
       },
       {
         id: 'politician',
-        reason: 'Démon nemůže mít schopnost Politiciana.',
+        reason: 'Démon nemůže mít schopnost Politika.',
       },
       {
         id: 'villageidiot',
         reason:
-          'Pokud je k dispozici volný žeton, Boffin může dát Démonovi schopnost Vesnického pobudy.',
+          'Pokud je k dispozici volný žeton, Vědátor může dát Démonovi schopnost Vesnického pobudy.',
       },
     ],
   },
@@ -126,7 +126,7 @@ export const jinxesCs: Array<Jinx> = [
       {
         id: 'organgrinder',
         reason:
-          'Pokud Cvičitel opic způsobuje hlasování se zavřenými očima, Sluha může zvednout ruku, ale jeho hlas se počítá jen tehdy, pokud hlasoval i jeho pán.',
+          'Pokud Flašinetář způsobuje hlasování se zavřenými očima, Sluha může zvednout ruku, ale jeho hlas se počítá jen tehdy, pokud hlasoval i jeho pán.',
       },
     ],
   },
@@ -198,7 +198,7 @@ export const jinxesCs: Array<Jinx> = [
       {
         id: 'engineer',
         reason:
-          'Pokud vznikne Legie, všichni zlí hráči se stanou Legií. Pokud je Legie ve hře, Inženýr to na začátku ví, ale nemá schopnost.',
+          'Pokud vznikne Legie, všichni zlí hráči se stanou Legií. Pokud je Legie ve hře, Mechanik to na začátku ví, ale nemá schopnost.',
       },
       {
         id: 'hatter',
@@ -212,7 +212,7 @@ export const jinxesCs: Array<Jinx> = [
       },
       {
         id: 'politician',
-        reason: 'Politician se může Legii jevit jako zlý.',
+        reason: 'Politik se může Legii jevit jako zlý.',
       },
       {
         id: 'preacher',
@@ -303,31 +303,30 @@ export const jinxesCs: Array<Jinx> = [
       {
         id: 'hatter',
         reason:
-          "Pokud Kloboučník zemře a Démon zvolí Lil' Monstu, zvolí také Přisluhovače, kterým se stane.",
+          'Pokud Kloboučník zemře a Démon zvolí Démoňátko, zvolí také Přisluhovače, kterým se stane.',
       },
       {
         id: 'magician',
         reason:
-          "Pokud je Kouzelník naživu, Vypravěč zvolí, který Přisluhovač opatruje Lil' Monstu.",
+          'Pokud je Kouzelník naživu, Vypravěč zvolí, který Přisluhovač opatruje Démoňátko.',
       },
       {
         id: 'poppygrower',
         reason:
-          "Pokud jsou Lil' Monsta a Maková panenka naživu, Přisluhovači se probouzejí jeden po druhém, dokud si jeden z nich nevezme žeton Lil' Monsty.",
+          'Pokud jsou Démoňátko a Maková panenka naživu, Přisluhovači se probouzejí jeden po druhém, dokud si jeden z nich nevezme žeton Démoňátka.',
       },
       {
         id: 'psychopath',
-        reason:
-          "Pokud Psychopat opatruje Lil' Monstu, zemře, když je popraven.",
+        reason: 'Pokud Psychopat opatruje Démoňátko, zemře, když je popraven.',
       },
       {
         id: 'scarletwoman',
         reason:
-          "Pokud Lil' Monsta zemře, když je naživu 5 nebo více hráčů, Šarlatová žena opatruje Lil' Monstu po zbytek hry.",
+          'Pokud Démoňátko zemře, když je naživu 5 nebo více hráčů, Šarlatová žena opatruje Démoňátko po zbytek hry.',
       },
       {
         id: 'vizier',
-        reason: "Pokud Vizír opatruje Lil' Monstu, zemře, když je popraven.",
+        reason: 'Pokud Vezír opatruje Démoňátko, zemře, když je popraven.',
       },
     ],
   },
@@ -366,7 +365,7 @@ export const jinxesCs: Array<Jinx> = [
       {
         id: 'vizier',
         reason:
-          'Pokud je Vizír ve hře, Kouzelník nemá schopnost, ale je imunní vůči schopnosti Vizíra.',
+          'Pokud je Vezír ve hře, Kouzelník nemá schopnost, ale je imunní vůči schopnosti Vezíra.',
       },
       {
         id: 'widow',
@@ -470,7 +469,7 @@ export const jinxesCs: Array<Jinx> = [
       {
         id: 'politician',
         reason:
-          'Pokud Ježibaba změní zlého hráče v Politiciana, nemůže se kvůli své vlastní schopnosti stát dobrým.',
+          'Pokud Ježibaba změní zlého hráče v Politika, nemůže se kvůli své vlastní schopnosti stát dobrým.',
       },
       {
         id: 'villageidiot',
@@ -490,7 +489,7 @@ export const jinxesCs: Array<Jinx> = [
       {
         id: 'boomdandy',
         reason:
-          'Pokud by Vypravěč získal schopnost Boomdandyho, jeden hráč se stane Boomdandym.',
+          'Pokud by Vypravěč získal schopnost Bumpráska, jeden hráč se stane Bumpráskem.',
       },
       {
         id: 'eviltwin',
@@ -554,55 +553,55 @@ export const jinxesCs: Array<Jinx> = [
       {
         id: 'banshee',
         reason:
-          'Každou noc* Riot zvolí žijícího dobrého hráče (jiného než v předchozích nocích): zvolená Smrtonoška zemře a získá svou schopnost.',
+          'Každou noc* Buřič zvolí žijícího dobrého hráče (jiného než v předchozích nocích): zvolená Smrtonoška zemře a získá svou schopnost.',
       },
       {
         id: 'exorcist',
         reason:
-          'Pokud Riot nominuje hráče zvoleného Exorcistou a ten je popraven, vyhrává dobro.',
+          'Pokud Buřič nominuje hráče zvoleného Exorcistou a ten je popraven, vyhrává dobro.',
       },
       {
         id: 'farmer',
         reason:
-          'Každou noc* Riot zvolí žijícího dobrého hráče (jiného než v předchozích nocích): zvolený Farmář použije svou schopnost, ale nezemře.',
+          'Každou noc* Buřič zvolí žijícího dobrého hráče (jiného než v předchozích nocích): zvolený Farmář použije svou schopnost, ale nezemře.',
       },
       {
         id: 'grandmother',
-        reason: 'Pokud je Riot ve hře a vnouče zemře popravou, vyhrává zlo.',
+        reason: 'Pokud je Buřič ve hře a vnouče zemře popravou, vyhrává zlo.',
       },
       {
         id: 'innkeeper',
         reason:
-          'Pokud Riot nominuje hráče chráněného Hostinským a ten je popraven, vyhrává dobro.',
+          'Pokud Buřič nominuje hráče chráněného Hostinským a ten je popraven, vyhrává dobro.',
       },
       {
         id: 'king',
         reason:
-          'Pokud je Riot ve hře a alespoň 1 hráč je mrtvý, Král se každou noc dozví jednu žijící postavu.',
+          'Pokud je Buřič ve hře a alespoň 1 hráč je mrtvý, Král se každou noc dozví jednu žijící postavu.',
       },
       {
         id: 'mayor',
         reason:
-          'Starosta se může rozhodnout vzpouru zastavit. Pokud to udělá, když je naživu jen 1 Riot, vyhrává dobro. Jinak vyhrává zlo.',
+          'Starosta se může rozhodnout vzpouru zastavit. Pokud to udělá, když je naživu jen 1 Buřič, vyhrává dobro. Jinak vyhrává zlo.',
       },
       {
         id: 'monk',
         reason:
-          'Pokud Riot nominuje hráče chráněného Mnichem a ten je popraven, vyhrává dobro.',
+          'Pokud Buřič nominuje hráče chráněného Mnichem a ten je popraven, vyhrává dobro.',
       },
       {
         id: 'ravenkeeper',
         reason:
-          'Každou noc* Riot zvolí žijícího dobrého hráče (jiného než v předchozích nocích): zvolená Strážkyně krkavců použije svou schopnost, ale nezemře.',
+          'Každou noc* Buřič zvolí žijícího dobrého hráče (jiného než v předchozích nocích): zvolená Strážkyně krkavců použije svou schopnost, ale nezemře.',
       },
       {
         id: 'sage',
         reason:
-          'Každou noc* Riot zvolí žijícího dobrého hráče (jiného než v předchozích nocích): zvolený Mudrc použije svou schopnost, ale nezemře.',
+          'Každou noc* Buřič zvolí žijícího dobrého hráče (jiného než v předchozích nocích): zvolený Mudrc použije svou schopnost, ale nezemře.',
       },
       {
         id: 'soldier',
-        reason: 'Pokud Riot nominuje Vojáka a ten je popraven, vyhrává dobro.',
+        reason: 'Pokud Buřič nominuje Vojáka a ten je popraven, vyhrává dobro.',
       },
     ],
   },
@@ -701,34 +700,34 @@ export const jinxesCs: Array<Jinx> = [
     hatred: [
       {
         id: 'alsaahir',
-        reason: 'Vypravěč neoznámí, že je Vizír ve hře.',
+        reason: 'Vypravěč neoznámí, že je Vezír ve hře.',
       },
       {
         id: 'courtier',
         reason:
-          'Pokud Vizír ztratí svou schopnost, dozví se to a nemůže zemřít během dne.',
+          'Pokud Vezír ztratí svou schopnost, dozví se to a nemůže zemřít během dne.',
       },
       {
         id: 'fearmonger',
         reason:
-          'Vizír se probouzí spolu se Strachotvůrcem, dozví se, koho zvolil, a nemůže rozhodnout o okamžité popravě tohoto hráče.',
+          'Vezír se probouzí spolu se Strachotvůrcem, dozví se, koho zvolil, a nemůže rozhodnout o okamžité popravě tohoto hráče.',
       },
       {
         id: 'investigator',
-        reason: 'Vypravěč neoznámí, že je Vizír ve hře.',
+        reason: 'Vypravěč neoznámí, že je Vezír ve hře.',
       },
       {
         id: 'politician',
-        reason: 'Politician se může Vizírovi jevit jako zlý.',
+        reason: 'Politik se může Vezírovi jevit jako zlý.',
       },
       {
         id: 'preacher',
         reason:
-          'Pokud Vizír ztratí svou schopnost, dozví se to a nemůže zemřít během dne.',
+          'Pokud Vezír ztratí svou schopnost, dozví se to a nemůže zemřít během dne.',
       },
       {
         id: 'zealot',
-        reason: 'Fanatik se může Vizírovi jevit jako zlý.',
+        reason: 'Fanatik se může Vezírovi jevit jako zlý.',
       },
     ],
   },
