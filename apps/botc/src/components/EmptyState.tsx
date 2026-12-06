@@ -39,6 +39,24 @@ interface EmptyStateProps {
   onLoadSavedScript: (id: string) => void
 }
 
+const EXPERIMENTAL_SCRIPTS_OPEN_KEY = 'botc.experimentalScriptsOpen'
+
+function readExperimentalScriptsOpen(): boolean {
+  try {
+    return localStorage.getItem(EXPERIMENTAL_SCRIPTS_OPEN_KEY) === 'true'
+  } catch {
+    return false
+  }
+}
+
+function writeExperimentalScriptsOpen(open: boolean) {
+  try {
+    localStorage.setItem(EXPERIMENTAL_SCRIPTS_OPEN_KEY, String(open))
+  } catch {
+    // Storage unavailable (private mode, blocked site data): keep in-memory state only.
+  }
+}
+
 /**
  * Component displayed when no script is loaded.
  * Shows sample scripts, optional experimental carousel scripts, and a link to botcscripts.com.
@@ -62,7 +80,15 @@ export function EmptyState({
   const { t } = useTranslation()
   const { language } = useLanguage()
   const roles = useTranslatedRoles(language)
-  const [showExperimentalScripts, setShowExperimentalScripts] = useState(false)
+  const [showExperimentalScripts, setShowExperimentalScripts] = useState(
+    readExperimentalScriptsOpen,
+  )
+
+  const toggleExperimentalScripts = () => {
+    const next = !showExperimentalScripts
+    setShowExperimentalScripts(next)
+    writeExperimentalScriptsOpen(next)
+  }
 
   // Helper to extract demon images from a saved script
   const getDemonImages = (script: SavedScript): string[] => {
@@ -241,7 +267,8 @@ export function EmptyState({
           <Button
             variant="outline"
             size="1"
-            onClick={() => setShowExperimentalScripts((prev) => !prev)}
+            aria-expanded={showExperimentalScripts}
+            onClick={toggleExperimentalScripts}
           >
             {t('Experimental Carousel scripts')}
           </Button>
