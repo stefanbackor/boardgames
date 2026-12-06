@@ -26,8 +26,7 @@ export const roleTranslationsCs: Record<string, RoleTranslation> = {
   },
   investigator: {
     name: 'Vyšetřovatel',
-    ability:
-      'Začínáš s informací, že jeden ze dvou hráčů je konkrétní Přisluhovač.',
+    ability: 'Začínáš s informací, že 1 ze 2 hráčů je konkrétní Přisluhovač.',
     reminders: ['Přisluhovač', 'Někdo jiný'],
     firstNightReminder:
       'Ukažte mu žeton Přisluhovače. Ukažte na oba hráče označené Vyšetřovatelovými žetony PŘISLUHOVAČ a NĚKDO JINÝ.',
@@ -72,7 +71,7 @@ export const roleTranslationsCs: Record<string, RoleTranslation> = {
     ability:
       'Pokud zemřeš v noci, budeš hned probuzena a vybereš 1 hráče: dozvíš se jeho postavu.',
     otherNightReminder:
-      'Pokud dnes v noci Strážkyně krkavců zemřela, vyberte hráče. Ukažte jí žeton postavy tohoto hráče.',
+      'Pokud dnes v noci Strážkyně krkavců zemřela, vybere 1 hráče. Ukažte jí žeton postavy tohoto hráče.',
   },
   virgin: {
     name: 'Panna',
@@ -156,17 +155,17 @@ export const roleTranslationsCs: Record<string, RoleTranslation> = {
     name: 'Byrokrat',
     ability:
       'Každou noc vybereš 1 hráče (ne sebe): jeho hlas se následující den počítá za 3 hlasy.',
-    reminders: ['3 votes'],
-    firstNightReminder: 'Byrokrat ukáže na hráče.',
-    otherNightReminder: 'Byrokrat ukáže na hráče.',
+    reminders: ['3 hlasy'],
+    firstNightReminder: 'Byrokrat vybere 1 hráče.',
+    otherNightReminder: 'Byrokrat vybere 1 hráče.',
   },
   thief: {
     name: 'Zloděj',
     ability:
       'Každou noc vybereš 1 hráče (ne sebe): jeho hlas je následující den negativní.',
-    reminders: ['Negative vote'],
-    firstNightReminder: 'Zloděj ukáže na hráče.',
-    otherNightReminder: 'Zloděj ukáže na hráče.',
+    reminders: ['Negativní hlas'],
+    firstNightReminder: 'Zloděj vybere 1 hráče.',
+    otherNightReminder: 'Zloděj vybere 1 hráče.',
   },
   gunslinger: {
     name: 'Pistolník',
@@ -176,7 +175,7 @@ export const roleTranslationsCs: Record<string, RoleTranslation> = {
   scapegoat: {
     name: 'Obětní beránek',
     ability:
-      'Pokud je odhlasován k popravě hráč tvé příslušnosti, můžeš být popraven místo něj.',
+      'Pokud je popraven hráč tvé příslušnosti, můžeš být popraven místo něj.',
   },
   beggar: {
     name: 'Žebrák',
@@ -187,7 +186,7 @@ export const roleTranslationsCs: Record<string, RoleTranslation> = {
     name: 'Babička',
     ability:
       'Začínáš s informací o jednom dobrém hráči a jeho postavě. Pokud ho zabije Démon, zemřeš také.',
-    reminders: ['Grandchild'],
+    reminders: ['Vnouče', 'Mrtvý'],
     firstNightReminder:
       'Ukažte na hráče, který je její vnouče a ukažte jí žeton jeho postavy.',
     otherNightReminder: 'Pokud Démon zabil vnouče, Babička zemře.',
@@ -227,7 +226,7 @@ export const roleTranslationsCs: Record<string, RoleTranslation> = {
     ability:
       'Každou noc* vybereš 1 hráče a zkusíš uhodnout jeho postavu: pokud bude tvůj tip špatný, zemřeš.',
     reminders: ['Mrtvý'],
-    otherNightReminder: 'Gambler vybere 1 hráče.',
+    otherNightReminder: 'Gambler vybere 1 hráče a 1 postavu.',
   },
   gossip: {
     name: 'Drbna',
@@ -254,7 +253,7 @@ export const roleTranslationsCs: Record<string, RoleTranslation> = {
   minstrel: {
     name: 'Pěvec',
     ability:
-      'Když Přisluhovač zemře popravou, všichni hráči (až na Pocestné) jsou až do soumraku dalšího dne opilí.',
+      'Když Přisluhovač zemře popravou, všichni ostatní hráči (až na Pocestné) jsou až do soumraku dalšího dne opilí.',
     reminders: ['Všichni jsou opilí'],
   },
   tealady: {
@@ -300,7 +299,7 @@ export const roleTranslationsCs: Record<string, RoleTranslation> = {
     firstNightReminder:
       'Pokud je ve hře alespoň 7 hráčů, probuďte Blázna. Ukažte mu žeton TOTO JSOU TVÍ PŘISLUHOVAČI. Ukažte na libovolné hráče. Ukažte mu žeton TYTO POSTAVY NEJSOU VE HŘE. Ukažte mu 3 žetony dobrých postav. Uspěte Blázna. Probuďte Démona. Ukažte mu žeton JSI a pak žeton Démona. Ukažte mu žeton TENTO HRÁČ JE a pak žeton Blázna. Ukažte na Blázna.',
     otherNightReminder:
-      'Udělejte vše tak, aby to vypadalo, že jedná skutečný Démon. Uspěte Blázna. Probuďte Démona.</br>Ukažte žeton Blázna a ukažte na hráče, kterého Blázen vybral.',
+      'Udělejte vše tak, aby to vypadalo, že jedná skutečný Démon. Uspěte Blázna. Probuďte Démona. Ukažte mu žeton Blázna a ukažte na Blázna, pak na hráče, které Blázen vybral.',
   },
   godfather: {
     name: 'Kmotr',
@@ -314,7 +313,7 @@ export const roleTranslationsCs: Record<string, RoleTranslation> = {
     name: 'Ďáblův advokát',
     ability:
       'Každou noc vybereš 1 živého hráče (jiného než tu minulou): pokud by měl být následující den popraven, nezemře.',
-    reminders: ['Survives execution'],
+    reminders: ['Přežije popravu'],
     firstNightReminder: 'Ďáblův advokát vybere 1 živého hráče.',
     otherNightReminder: 'Ďáblův advokát vybere 1 živého hráče.',
   },
@@ -349,7 +348,7 @@ export const roleTranslationsCs: Record<string, RoleTranslation> = {
   shabaloth: {
     name: 'Shabaloth',
     ability:
-      'Každou noc* vybereš 2 hráče: ti zemřou. Hráč zabitý předchozí noc může být vyvržen zpět (oživen).',
+      'Každou noc* vybereš 2 hráče: ti zemřou. Mrtvý hráč, kterého jsi vybral minulou noc, může být vyvržen zpět (oživen).',
     reminders: ['Mrtvý', 'Živý'],
     otherNightReminder:
       'Hráč vybraný Shabalothem předchozí noc může být vyvržen zpět. Shabaloth vybere 2 hráče.',
@@ -368,12 +367,12 @@ export const roleTranslationsCs: Record<string, RoleTranslation> = {
       'Během své první noci získáváš schopnost Měšťana nebo Přisluhovače dle své příslušnosti.',
     reminders: ['Je učedník'],
     firstNightReminder:
-      'Ukažte Učedníkovi žeton JSI a pak žeton Měšťana nebo Přisluhovače.',
+      'Ukažte Učedníkovi žeton JSI a pak žeton Měšťana nebo Přisluhovače. Prohoďte žeton Učedníka za žeton Měšťana nebo Přisluhovače.',
   },
   matron: {
     name: 'Matrona',
     ability:
-      'Každý den můžeš až třikrát vybrat 2 hráče, kteří si prohodí svá místa. Hráči nemohou odejít ze svého místa k soukroému hovoru.',
+      'Každý den můžeš až třikrát vybrat 2 hráče, kteří si prohodí svá místa. Hráči nemohou odejít ze svého místa k soukromému hovoru.',
   },
   judge: {
     name: 'Soudce',
@@ -411,7 +410,7 @@ export const roleTranslationsCs: Record<string, RoleTranslation> = {
     name: 'Zaklínač hadů',
     ability:
       'Každou noc vybereš 1 živého hráče: pokud je to Démon, prohodíte si postavu i příslušnost a on je otrávený.',
-    reminders: ['Poisoned'],
+    reminders: ['Otrávený'],
     firstNightReminder:
       'Zaklínač hadů vybere 1 hráče. Pokud vybral Démona: Ukažte mu žeton JSI a žeton Démona. Ukažte palec dolů. Prohoďte žetony Zaklínače hadů a Démona. Uspěte starého Zaklínače hadů. Probuďte starého Démona. Ukažte mu žeton JSI a žeton Zaklínače hadů. Ukažte palec nahoru.',
     otherNightReminder:
@@ -421,7 +420,7 @@ export const roleTranslationsCs: Record<string, RoleTranslation> = {
     name: 'Matematik',
     ability:
       'Každou noc se dozvíš, kolik schopností hráčů fungovalo abnormálně (od úsvitu) v důsledku schopnosti jiné postavy.',
-    reminders: ['Abnormalní'],
+    reminders: ['Abnormální'],
     firstNightReminder: 'Ukažte počet prstů.',
     otherNightReminder: 'Ukažte počet prstů.',
   },
@@ -461,7 +460,7 @@ export const roleTranslationsCs: Record<string, RoleTranslation> = {
     name: 'Filozof',
     ability:
       'Jednou za hru, v noci, vybereš 1 dobrou postavu: získáš její schopnost. Pokud je tato postava ve hře, stává se opilou.',
-    reminders: ['Opilý', 'Je Filosof'],
+    reminders: ['Opilý', 'Je Filozof'],
     firstNightReminder:
       'Filosof může vybrat 1 postavu. V případě potřeby mu prohoďte žeton postavy.',
     otherNightReminder:
@@ -476,13 +475,13 @@ export const roleTranslationsCs: Record<string, RoleTranslation> = {
   juggler: {
     name: 'Kejklíř',
     ability:
-      'První den zkus veřejně uhádnout až 5 postav hráčů. Tu noc se dozvíš, kolik jsi jich uhodl správně.',
-    reminders: ['Correct'],
+      'Během svého prvního dne můžeš veřejně tipovat postavy až 5 hráčů. Tu noc se dozvíš, kolik jsi jich uhodl správně.',
+    reminders: ['Správně'],
     otherNightReminder: 'Ukažte počet prstů.',
   },
   sage: {
     name: 'Mudrc',
-    ability: 'Pokud tě zabije Démon, dozvíš se, že je to jeden ze dvou hráčů.',
+    ability: 'Pokud tě zabije Démon, dozvíš se, že je to 1 ze 2 hráčů.',
     otherNightReminder:
       'Pokud Mudrce zabil Démon, probuďte Mudrce a ukažte na 2 hráče. 1 z nich musí být Démon.',
   },
@@ -496,15 +495,15 @@ export const roleTranslationsCs: Record<string, RoleTranslation> = {
     ability: 'Když zemřeš, 1 hráč je odteď trvale opilý.',
     reminders: ['Opilý'],
     otherNightReminder:
-      'Popkud Zlatíčko zemřelo, 1 hráč je ihned otrávený. Piokud jste tak již neučinili, udělejte to teď.',
+      'Pokud Zlatíčko zemřelo, 1 hráč se ihned stal opilým. Pokud jste tak ještě neučinili, udělejte to teď.',
   },
   barber: {
     name: 'Holič',
     ability:
       'Pokud jsi tento den nebo tuto noc zemřel, Démon může vybrat 2 hráče (ne dalšího Démona), kteří si prohodí postavy.',
-    reminders: ['Haircuts tonight'],
+    reminders: ['Stříhání dnes v noci'],
     otherNightReminder:
-      'Pokud tento den nebo tuto noc Holič umřel, ukažte Démonovi žeton TATO POSTAVA TĚ VYBRALA a žeton Holiče. Pokud Démon vybere 2 hráče, jednoho po druhém je probuďte. Ukažte jim žeton JSI a žeton jejich nové postavy.',
+      'Pokud tento den nebo tuto noc Holič zemřel, ukažte Démonovi žeton TATO POSTAVA TĚ VYBRALA a žeton Holiče. Pokud Démon vybere 2 hráče, jednoho po druhém je probuďte. Ukažte jim žeton JSI a žeton jejich nové postavy.',
   },
   klutz: {
     name: 'Nešika',
@@ -515,7 +514,7 @@ export const roleTranslationsCs: Record<string, RoleTranslation> = {
     name: 'Zlé dvojče',
     ability:
       'Ty a hráč druhé strany o sobě víte. Pokud je ten dobrý z vás popraven, zlo vyhrává. Dobro nemůže vyhrát, jste-li oba naživu.',
-    reminders: ['Twin'],
+    reminders: ['Dvojče'],
     firstNightReminder:
       'Probuďte obě dvojčata. Nechte je navázat oční kontakt. Ukažte žeton postavy Dobrého dvojčete Zlému dvojčeti a naopak.',
   },
@@ -523,7 +522,7 @@ export const roleTranslationsCs: Record<string, RoleTranslation> = {
     name: 'Čarodějnice',
     ability:
       'Každou noc vybereš 1 hráče: pokud bude následující den nominovat, zemře. O tuto schopnost přicházíš, pokud jsou naživu pouze 3 hráči.',
-    reminders: ['Cursed'],
+    reminders: ['Prokletý'],
     firstNightReminder: 'Čarodějnice vybere 1 hráče.',
     otherNightReminder: 'Čarodějnice vybere 1 hráče.',
   },
@@ -531,11 +530,11 @@ export const roleTranslationsCs: Record<string, RoleTranslation> = {
     name: 'Cerenovus',
     ability:
       'Každou noc vybereš 1 hráče a 1 dobrou postavu: následující den musí být vybraný hráč „posedlý“ představou, že je tou postavou, jinak může být popraven.',
-    reminders: ['Mad'],
+    reminders: ['Posedlý'],
     firstNightReminder:
-      'Cerenovus vybere 1 hráče a 1 dobrou postavu. Uspěte Cerenovuse. Probuďte vybraného hráče. Ukažte mu žeton TATO POSTAVA TĚ VYBRALA a žeton Cerenovuse a pak i žeton postavy, ktrou má být posedlý.',
+      'Cerenovus vybere 1 hráče a 1 postavu. Uspěte Cerenovuse. Probuďte vybraného hráče. Ukažte mu žeton TATO POSTAVA TĚ VYBRALA, žeton Cerenovuse a pak žeton postavy, kterou má být posedlý.',
     otherNightReminder:
-      'Cerenovus vybere 1 hráče a 1 dobrou postavu. Uspěte Cerenovuse. Probuďte vybraného hráče. Ukažte mu žeton TATO POSTAVA TĚ VYBRALA a žeton Cerenovuse a pak i žeton postavy, ktrou má být posedlý.',
+      'Cerenovus vybere 1 hráče a 1 postavu. Uspěte Cerenovuse. Probuďte vybraného hráče. Ukažte mu žeton TATO POSTAVA TĚ VYBRALA, žeton Cerenovuse a pak žeton postavy, kterou má být posedlý.',
   },
   pithag: {
     name: 'Ježibaba',
@@ -547,54 +546,54 @@ export const roleTranslationsCs: Record<string, RoleTranslation> = {
   fanggu: {
     name: 'Fang Gu',
     ability:
-      'Každou noc* vybereš 1 hráče: ten zemře. Když takto poprvé zabiješ Podivína, stane se Fang Guem a ty zemřeš namísto něj. [+1 Podivín]',
-    reminders: ['Mrtvý', 'Once'],
+      'Každou noc* vybereš 1 hráče: ten zemře. Když takto poprvé zabiješ Podivína, stane se zlým Fang Guem a ty zemřeš namísto něj. [+1 Podivín]',
+    reminders: ['Mrtvý', 'Jednou'],
     otherNightReminder:
-      'Fang Gu vybere 1 hráče. Pokud vybral Podivína: Nahraďte žeton tohoto Podivína náhradním žetonem Fang Gu. Uspěte Fang Gu. Probuďte vybraného hráče. Ukažte mu žeton JSI a žeton Fang Gu. Ukažte mu palec dolů.',
+      'Fang Gu vybere 1 hráče. Pokud vybral Podivína (jen jednou za hru): Nahraďte žeton tohoto Podivína náhradním žetonem Fang Gu. Uspěte Fang Gu. Probuďte vybraného hráče. Ukažte mu žeton JSI a žeton Fang Gu. Ukažte mu palec dolů.',
   },
   vigormortis: {
     name: 'Vigormortis',
     ability:
       'Každou noc* vybereš 1 hráče: ten zemře. Přisluhovači, které zabiješ, si ponechají svou schopnost a otráví 1 svého sousedícího Měšťana. [-1 Podivín]',
-    reminders: ['Mrtvý', 'Has ability', 'Poisoned'],
+    reminders: ['Mrtvý', 'Má schopnost', 'Otrávený'],
     otherNightReminder:
-      'Vigormortis vybere 1 hráče. Pokud vybral Přisluhovače, 1 sousedící Měšťan je otráven.',
+      'Vigormortis vybere 1 hráče. Pokud vybral Přisluhovače, otravte 1 sousedícího Měšťana.',
   },
   nodashii: {
     name: 'No Dashii',
     ability:
       'Každou noc* vybereš 1 hráče: ten zemře. Dva tví sousedící Měšťané (1 z každé strany) jsou otráveni.',
-    reminders: ['Mrtvý', 'Poisoned'],
+    reminders: ['Mrtvý', 'Otrávený'],
     otherNightReminder: 'No Dashii vybere 1 hráče.',
   },
   vortox: {
     name: 'Vortox',
     ability:
-      'Každou noc* vybereš 1 hráče: ten zemře. Schopnosti Měšťanů dávají falešné informace. Pokud není někdo každý den popraven, zlo vyhrává.',
+      'Každou noc* vybereš 1 hráče: ten zemře. Schopnosti Měšťanů dávají falešné informace. Pokud v některý den nikdo není popraven, zlo vyhrává.',
     reminders: ['Mrtvý'],
     otherNightReminder: 'Vortox vybere 1 hráče.',
   },
   barista: {
     name: 'Kavárník',
     ability:
-      'Každou noc až do soumraku buď 1) je jeden hráč střízlivý, zdravý a dostává pravdivé informace, nebo 2) jeho schopnost funguje dvakrát. Dozví se, která možnost platí.',
-    reminders: ['Sober & Healthy', 'Ability twice'],
+      'Každou noc až do soumraku: buď 1) se jeden hráč stane střízlivým a zdravým a dostane pravdivé informace, nebo 2) jeho schopnost bude fungovat dvakrát. Hráč se dozví, co z toho platí.',
+    reminders: ['Střízlivý a zdravý', 'Schopnost dvakrát', '?'],
     firstNightReminder:
-      'Vyberte hráče, probuďte ho a řekněte mu, jaký účinek Kavárníka ho ovlivňuje. Podle toho s ním naložte (střízlivý/zdravý/pravdivé informace nebo jeho schopnost funguje dvakrát).',
+      'Vyberte 1 hráče. Probuďte ho, ukažte mu žeton TATO POSTAVA TĚ VYBRALA a žeton Kavárníka, pak ukažte počet prstů.',
     otherNightReminder:
-      'Vyberte hráče, probuďte ho a řekněte mu, jaký účinek Kavárníka ho ovlivňuje. Podle toho s ním naložte (střízlivý/zdravý/pravdivé informace nebo jeho schopnost funguje dvakrát).',
+      'Vyberte 1 hráče. Probuďte ho, ukažte mu žeton TATO POSTAVA TĚ VYBRALA a žeton Kavárníka, pak ukažte počet prstů.',
   },
   harlot: {
     name: 'Nevěstka',
     ability:
-      'Každou noc* vybereš 1 živého hráče: pokud souhlasí, dozvíš se jeho postavu, ale můžete oba zemřít.',
+      'Každou noc* vybereš 1 živého hráče: pokud bude souhlasit, dozvíš se jeho postavu, ale oba můžete zemřít.',
     reminders: ['Mrtvý'],
     otherNightReminder:
-      'Nevěstka ukáže na libovolného hráče. Poté Nevěstku uspěte. Probuďte vybraného hráče, ukažte mu žeton TATO POSTAVA TĚ VYBRALA a poté žeton Nevěstky. Hráč buď přikývne (ano), nebo zavrtí hlavou (ne). Pokud přikývl, probuďte Nevěstku a ukažte jí žeton postavy vybraného hráče. Poté se můžete rozhodnout, že oba hráči zemřou.',
+      'Nevěstka vybere 1 živého hráče. Uspěte Nevěstku. Probuďte vybraného hráče, ukažte mu žeton TATO POSTAVA TĚ VYBRALA, pak žeton Nevěstky. Pokud hráč přikývne, probuďte Nevěstku a ukažte jí žeton postavy vybraného hráče. Oba hráči mohou zemřít.',
   },
   butcher: {
     name: 'Řezník',
-    ability: 'Každý den po první popravě můžeš znovu někoho nominovat.',
+    ability: 'Každý den, po první popravě můžeš nominovat znovu.',
   },
   bonecollector: {
     name: 'Sběratel kostí',
@@ -602,54 +601,50 @@ export const roleTranslationsCs: Record<string, RoleTranslation> = {
       'Jednou za hru, v noci*, vybereš 1 mrtvého hráče: až do soumraku má zpět svou schopnost.',
     reminders: ['Bez schopnosti', 'Má schopnost'],
     otherNightReminder:
-      'Sběratel kostí buď zavrtí hlavou (ne), nebo ukáže na jakéhokoli mrtvého hráče. Pokud ukázal na mrtvého hráče, položte jeho žeton MÁ SCHOPNOST k žetonu postavy vybraného hráče. (Možná ho budete muset tuto noc probudit, aby ji použil.)',
+      'Sběratel kostí může vybrat 1 mrtvého hráče. V případě potřeby vybraného hráče probuďte, aby použil svou schopnost.',
   },
   deviant: {
     name: 'Deviant',
-    ability: 'Pokud jsi dnes byl vtipný, nemůžeš zemřít vyhoštěním.',
+    ability: 'Pokud během dne sršíš vtipem, nemůžeš ten den zemřít vyhoštěním.',
   },
   noble: {
     name: 'Šlechtic',
-    ability: 'Začínáš s informací o 3 hráčích, z kterých přesně 1 je zlý.',
-    reminders: ['Seen'],
-    firstNightReminder:
-      'Ukažte na 3 hráče v libovolném pořadí, z nichž přesně 1 je zlý.',
+    ability: 'Začínáš s informací o 3 hráčích, z nichž přesně 1 je zlý.',
+    reminders: ['Viděný'],
+    firstNightReminder: 'Ukažte na 3 hráče označené žetony VIDĚNÝ.',
   },
   bountyhunter: {
     name: 'Lovec odměn',
     ability:
       'Začínáš s informací o 1 zlém hráči. Pokud tento hráč zemře, dozvíš se dalšího zlého hráče. [1 Měšťan je zlý]',
-    reminders: ['Known'],
-    firstNightReminder:
-      'Ukažte na 1 zlého hráče. Probuďte Měšťana, který je zlý, a ukažte mu žeton JSI a poté signál palec dolů (zlo).',
+    reminders: ['Viděný'],
+    firstNightReminder: 'Ukažte na hráče označeného žetonem VIDĚNÝ.',
     otherNightReminder:
-      'Pokud známý zlý hráč zemřel, ukažte na dalšího zlého hráče.',
+      'Pokud hráč označený žetonem VIDĚNÝ tento den nebo tuto noc zemřel, ukažte na nového hráče označeného žetonem VIDĚNÝ.',
   },
   pixie: {
-    name: 'Víla',
+    name: 'Skřítek',
     ability:
-      'Začínáš s informací o 1 Měšťanovi, který je ve hře. Pokud jsi posedlá, že jsi tato postava, získáš jeho schopnost, když umře.',
-    reminders: ['Mad', 'Has ability'],
-    firstNightReminder: 'Ukažte Víle žeton 1 Měšťana, který je ve hře.',
+      'Začínáš s informací o 1 Měšťanovi, který je ve hře. Pokud jsi posedlý, že jsi tato postava, získáš jeho schopnost, když zemře.',
+    reminders: ['Posedlý', 'Má schopnost'],
+    firstNightReminder: 'Ukažte mu žeton Měšťana označeného žetonem POSEDLÝ.',
   },
   general: {
     name: 'Generál',
     ability:
       'Každou noc se dozvíš, která strana má podle vypravěče navrch. Dobro, zlo, nebo nikdo.',
-    firstNightReminder:
-      'Ukažte Generálovi palec nahoru, pokud vítězí dobro, palec dolů, pokud vítězí zlo, nebo palec do strany, pokud nemá navrch nikdo.',
-    otherNightReminder:
-      'Ukažte Generálovi palec nahoru, pokud vítězí dobro, palec dolů, pokud vítězí zlo, nebo palec do strany, pokud nemá navrch nikdo.',
+    firstNightReminder: 'Ukažte palec nahoru, dolů, nebo do strany.',
+    otherNightReminder: 'Ukažte palec nahoru, dolů, nebo do strany.',
   },
   preacher: {
     name: 'Kazatel',
     ability:
       'Každou noc vybereš 1 hráče. Pokud to je Přisluhovač, dozví se to. Všichni takto vybraní Přisluhovači ztrácejí svou schopnost.',
-    reminders: ['At a sermon'],
+    reminders: ['Bez schopnosti'],
     firstNightReminder:
-      'Kazatel vybere hráče. Pokud vybral Přisluhovače, probuďte Přisluhovače a ukažte mu žeton TATO POSTAVA TĚ VYBRALA a poté žeton Kazatele.',
+      'Kazatel vybere 1 hráče. Pokud vybral Přisluhovače: Uspěte Kazatele. Probuďte vybraného hráče. Ukažte mu žeton TATO POSTAVA TĚ VYBRALA a žeton Kazatele.',
     otherNightReminder:
-      'Kazatel vybere hráče. Pokud vybral Přisluhovače, probuďte Přisluhovače a ukažte mu žeton TATO POSTAVA TĚ VYBRALA a poté žeton Kazatele.',
+      'Kazatel vybere 1 hráče. Pokud vybral Přisluhovače: Uspěte Kazatele. Probuďte vybraného hráče. Ukažte mu žeton TATO POSTAVA TĚ VYBRALA a žeton Kazatele.',
   },
   villageidiot: {
     name: 'Vesnický pobuda',
@@ -657,51 +652,43 @@ export const roleTranslationsCs: Record<string, RoleTranslation> = {
       'Každou noc vybereš 1 hráče: dozvíš se jeho příslušnost. [+0 až +2 Vesnických pobudů, přičemž jeden z těch dalších je opilý.]',
     reminders: ['Opilý'],
     firstNightReminder:
-      'Vesnický pobuda ukáže na hráče; ukažte palec nahoru, pokud je tento hráč dobrý, nebo palec dolů, pokud je zlý.',
+      'Pokud je ve hře více Vesnických pobudů, označte jednoho z nich žetonem OPILÝ. Probouzejte Vesnické pobudy jednoho po druhém, každý vybere 1 hráče. Ukažte palec nahoru, nebo dolů.',
     otherNightReminder:
-      'Vesnický pobuda ukáže na hráče; ukažte palec nahoru, pokud je tento hráč dobrý, nebo palec dolů, pokud je zlý.',
+      'Probouzejte Vesnické pobudy jednoho po druhém, každý vybere 1 hráče. Ukažte palec nahoru, nebo dolů.',
   },
   king: {
     name: 'Král',
     ability:
-      'Pokud je mrtvých více než živých, každou noc se dozvíš jednu živou postavu. Démon ví, kdo jsi.',
+      'Každou noc, pokud je mrtvých stejně nebo více než živých, se dozvíš jednu živou postavu. Démon ví, že jsi Král.',
     firstNightReminder:
-      'Probuďte Démona, ukažte mu žeton TATO POSTAVA TĚ VYBRALA, poté žeton Krále a ukažte na hráče Krále.',
+      'Probuďte Démona. Ukažte mu žeton TENTO HRÁČ JE a žeton Krále, pak ukažte na Krále.',
     otherNightReminder:
-      'Pokud je mrtvých více než živých, ukažte Králi žeton postavy některého živého hráče.',
+      'Pokud je mrtvých stejně nebo více než živých, ukažte Králi žeton postavy 1 živého hráče.',
   },
   balloonist: {
     name: 'Balonář',
     ability:
-      'Každou noc se dozvíš o 1 hráči jiného typu postavy než poslední noc. [+0 nebo +1 Podivín]',
-    reminders: [
-      'Seen Townsfolk',
-      'Seen Outsider',
-      'Seen Minion',
-      'Seen Demon',
-      'Seen traveller',
-    ],
-    firstNightReminder:
-      'Vyberte typ postavy. Ukažte na hráče, jehož postava je tohoto typu. Položte Balonářův žeton VIDĚN na žeton této postavy.',
+      'Každou noc se dozvíš o 1 hráči jiného typu postavy než noc minulou. [+0 nebo +1 Podivín]',
+    reminders: ['Viděný'],
+    firstNightReminder: 'Ukažte na libovolného hráče.',
     otherNightReminder:
-      'Vyberte typ postavy, u kterého ještě není žádný žeton VIDĚN vedle postavy tohoto typu. Ukažte na hráče, jehož postava je tohoto typu (pokud nějaký je). Položte Balonářův žeton VIDĚN na žeton této postavy.',
+      'Ukažte na hráče s jiným typem postavy, než měl naposledy ukázaný hráč.',
   },
   cultleader: {
     name: 'Vůdce sekty',
     ability:
       'Každou noc získáváš příslušnost svého živého souseda. Pokud se do tvé sekty přidají všichni dobří hráči, tvůj tým vyhrává.',
     firstNightReminder:
-      'Pokud se Vůdci sekty změnila příslušnost, ukažte mu podle toho signál palec nahoru (dobro) nebo palec dolů (zlo).',
+      'Vůdce sekty může změnit stranu. Pokud se tak stane, ukažte mu žeton JSI a palec nahoru, nebo dolů.',
     otherNightReminder:
-      'Pokud se Vůdci sekty změnila příslušnost, ukažte mu podle toho signál palec nahoru (dobro) nebo palec dolů (zlo).',
+      'Vůdce sekty může změnit stranu. Pokud se tak stane, ukažte mu žeton JSI a palec nahoru, nebo dolů.',
   },
   lycanthrope: {
     name: 'Vlkodlak',
     ability:
-      'Každou noc* vybereš 1 živého hráče: pokud je na straně dobra, zemře, ale Démon tu noc nezabíjí. Jeden dobrý hráč se jeví jako zlý.',
-    reminders: ['Mrtvý'],
-    otherNightReminder:
-      'Vlkodlak ukáže na živého hráče: pokud je dobrý, zemře a této noci už nikdo další zemřít nemůže.',
+      'Každou noc* vybereš 1 živého hráče: pokud je na straně dobra, zemře, ale Démon tuto noc nezabíjí. Jeden dobrý hráč se jeví jako zlý.',
+    reminders: ['Faux paw', 'Mrtvý'],
+    otherNightReminder: 'Vlkodlak vybere 1 hráče.',
   },
   amnesiac: {
     name: 'Amnesiak',
@@ -709,186 +696,183 @@ export const roleTranslationsCs: Record<string, RoleTranslation> = {
       'Nevíš, jakou máš schopnost. Každý den ji zkusíš u vypravěče v soukromí uhodnout. Dozvíš se, jak přesný je tvůj odhad.',
     reminders: ['?'],
     firstNightReminder:
-      'Rozhodněte o celé schopnosti Amnesiaka. Pokud jeho schopnost způsobí, že se má tuto noc probudit, probuďte ho a proveďte jeho schopnost.',
+      'Udělejte vše potřebné, aby se naplnila schopnost Amnesiaka.',
     otherNightReminder:
-      'Pokud schopnost Amnesiaka způsobí, že se má tuto noc probudit, probuďte ho a proveďte jeho schopnost.',
+      'Udělejte vše potřebné, aby se naplnila schopnost Amnesiaka.',
   },
   nightwatchman: {
     name: 'Noční hlídka',
-    ability: 'Jednou za hru vybereš hráče: dozví se, kdo jsi.',
+    ability:
+      'Jednou za hru, v noci, vybereš 1 hráče: dozví se, že jsi Noční hlídka.',
     reminders: ['Bez schopnosti'],
     firstNightReminder:
-      'Noční hlídka může ukázat na hráče. Probuďte tohoto hráče, ukažte mu žeton TATO POSTAVA TĚ VYBRALA a poté žeton Noční hlídky, pak ukažte na hráče Noční hlídky.',
+      'Noční hlídka může vybrat 1 hráče. Uspěte Noční hlídku. Probuďte vybraného hráče. Ukažte mu žeton TENTO HRÁČ JE a žeton Noční hlídky, pak ukažte na Noční hlídku.',
     otherNightReminder:
-      'Noční hlídka může ukázat na hráče. Probuďte tohoto hráče, ukažte mu žeton TATO POSTAVA TĚ VYBRALA a poté žeton Noční hlídky, pak ukažte na hráče Noční hlídky.',
+      'Noční hlídka může vybrat 1 hráče. Uspěte Noční hlídku. Probuďte vybraného hráče. Ukažte mu žeton TENTO HRÁČ JE a žeton Noční hlídky, pak ukažte na Noční hlídku.',
   },
   engineer: {
-    name: 'Inženýr',
+    name: 'Mechanik',
     ability:
-      'Jednou za hru během noci můžeš vybrat, kteří Přisluhovači, nebo Démon bude ve hře.',
+      'Jednou za hru, v noci, vybereš, kteří Přisluhovači nebo který Démon je ve hře.',
     reminders: ['Bez schopnosti'],
     firstNightReminder:
-      'Inženýr buď zavrtí hlavou (ne), nebo ukáže na Démona, nebo ukáže na odpovídající počet Přisluhovačů. Pokud si Inženýr vybral postavy, nahraďte Démona nebo Přisluhovače zvolenými postavami, poté probuďte příslušné hráče a ukažte jim žeton JSI a jejich nové žetony postav.',
+      'Mechanik může vybrat Přisluhovače, nebo Démony. Uspěte Mechanika. Probuďte vybrané hráče jednoho po druhém. Ukažte jim žeton JSI a žeton jejich nové postavy.',
     otherNightReminder:
-      'Inženýr buď zavrtí hlavou (ne), nebo ukáže na Démona, nebo ukáže na odpovídající počet Přisluhovačů. Pokud si Inženýr vybral postavy, nahraďte Démona nebo Přisluhovače zvolenými postavami, poté probuďte příslušné hráče a ukažte jim žeton JSI a jejich nové žetony postav.',
+      'Mechanik může vybrat Přisluhovače, nebo Démony. Uspěte Mechanika. Probuďte vybrané hráče jednoho po druhém. Ukažte jim žeton JSI a žeton jejich nové postavy.',
   },
   fisherman: {
     name: 'Rybář',
     ability:
-      'Jednou za hru můžeš soukromě zajít za Vypravěčem a získat radu, jak má tvůj tým vyhrát.',
+      'Jednou za hru, během dne, můžeš soukromě zajít za vypravěčem a získat radu, která tvému týmu pomůže vyhrát.',
     reminders: ['Bez schopnosti'],
   },
   huntsman: {
     name: 'Lovec',
     ability:
-      'Jednou za hru v noci vybereš živého hráče: pokud je to Kráska, stane se Měšťanem, který není ve hře. [+ Kráska]',
+      'Jednou za hru, v noci, vybereš 1 živého hráče: pokud je to Kráska, stane se Měšťanem, který není ve hře. [+ Kráska]',
     reminders: ['Bez schopnosti'],
     firstNightReminder:
-      'Lovec buď zavrtí hlavou (ne), nebo ukáže na hráče. Pokud ukáže na Krásku, probuďte ji, ukažte jí žeton JSI a žeton Měšťana, který není ve hře.',
+      'Lovec může vybrat 1 hráče. Pokud vybral Krásku: Uspěte Lovce. Probuďte vybraného hráče. Ukažte mu žeton JSI a žeton jeho nové postavy.',
     otherNightReminder:
-      'Lovec buď zavrtí hlavou (ne), nebo ukáže na hráče. Pokud ukáže na Krásku, probuďte ji, ukažte jí žeton JSI a žeton Měšťana, který není ve hře.',
+      'Lovec může vybrat 1 hráče. Pokud vybral Krásku: Uspěte Lovce. Probuďte vybraného hráče. Ukažte mu žeton JSI a žeton jeho nové postavy.',
   },
   alchemist: {
     name: 'Alchymista',
     ability:
-      'Máš schopnost Přisluhovače. Při použití shopnosti Vypravěč může vyzvat ke změně volby.',
+      'Máš schopnost Přisluhovače. Když ji používáš, vypravěč tě může požádat, abys změnil svůj výběr.',
     remindersGlobal: ['Je Alchymista'],
-    firstNightReminder: 'Ukažte mu žeton JSI a žeton postavy Přisluhovače.',
+    firstNightReminder: 'Ukažte mu žeton JSI a žeton Přisluhovače.',
   },
   farmer: {
     name: 'Farmář',
-    ability: 'Pokud v noci zemřeš, živý dobrý hráč se stane Farmářem.',
+    ability: 'Pokud zemřeš v noci, 1 živý dobrý hráč se stane Farmářem.',
     otherNightReminder:
-      'Pokud dnes v noci zemřel Farmář, vyberte jiného dobrého hráče a udělejte z něj Farmáře. Probuďte tohoto hráče, ukažte mu žeton JSI a žeton postavy Farmáře.',
+      'Pokud dnes v noci Farmář zemřel, probuďte 1 živého dobrého hráče. Ukažte mu žeton JSI a žeton Farmáře.',
   },
   magician: {
     name: 'Kouzelník',
     ability:
       'Démon si myslí, že jsi Přisluhovač. Přisluhovači si myslí, že jsi Démon.',
     firstNightReminder:
-      'Během informací pro Přisluhovače ukažte na Kouzelníka a Démona. Během informací pro Démona ukažte na Kouzelníka a Přisluhovače.',
+      'Během Informací pro Přisluhovače ukažte na Kouzelníka a na Démona. Během Informací pro Démona ukažte na Kouzelníka a na Přisluhovače.',
   },
   choirboy: {
     name: 'Zpěváček',
     ability:
       'Pokud Démon zabije Krále, dozvíš se, který hráč je Démon. [+ Král]',
-    otherNightReminder:
-      'Pokud Krále zabil Démon, probuďte Zpěváčka a ukažte na hráče Démona.',
+    otherNightReminder: 'Pokud Krále zabil Démon, ukažte na Démona.',
   },
   poppygrower: {
     name: 'Maková panenka',
     ability:
       'Přisluhovači a Démoni se navzájem neznají. Pokud zemřeš, tu noc se o sobě dozvědí.',
-    reminders: ['Evil wakes'],
+    reminders: ['Zlo se probudí'],
     firstNightReminder:
-      'Nesdělujte Démonovi ani Přisluhovačům, kdo jsou ostatní z nich.',
+      'Přeskočte Informace pro Přisluhovače i Informace pro Démona. Probuďte Démona. Ukažte mu žeton TYTO POSTAVY NEJSOU VE HŘE. Ukažte mu 3 žetony dobrých postav, které nejsou ve hře.',
     otherNightReminder:
-      'Pokud Maková panenka zemřela, ukažte Přisluhovačům a Démonovi, kdo jsou navzájem.',
+      'Pokud Maková panenka tento den nebo tuto noc zemřela, probuďte všechny Přisluhovače. Ukažte jim žeton TOTO JE DÉMON. Ukažte na Démona. Uspěte Přisluhovače. Probuďte Démona. Ukažte mu žeton TOTO JSOU TVÍ PŘISLUHOVAČI. Ukažte na Přisluhovače.',
   },
   atheist: {
     name: 'Ateista',
     ability:
-      'Vypravěč může porušovat pravidla hry a dobro vyhraje, je-li popraven (i když jsi mrtvý). [Žádné zlé postavy]',
+      'Vypravěč může porušovat pravidla hry. Je-li vypravěč popraven, dobro vyhrává (i když jsi mrtvý). [Žádné zlé postavy]',
   },
   ogre: {
     name: 'Zlobr',
     ability:
       'Během své první noci vybereš 1 hráče (ne sebe): získáváš jeho příslušnost (nevíš jakou), i když jsi opilý nebo otrávený.',
-    reminders: ['Friend'],
-    firstNightReminder:
-      'Zlobr ukáže na hráče (ne na sebe) a získá jeho příslušnost.',
+    reminders: ['Přítel'],
+    firstNightReminder: 'Zlobr vybere 1 hráče.',
   },
   cannibal: {
     name: 'Kanibal',
     ability:
-      'Máš schopnost naposledy popravené postavy, která zemřela. Pokud byla na straně zla, jsi otrávený, dokud nezemře popravou dobrý hráč.',
-    reminders: ['Poisoned', 'Dnes zemřel'],
+      'Máš schopnost postavy, která jako poslední zemřela popravou. Pokud byla na straně zla, jsi otrávený, dokud nezemře popravou dobrý hráč.',
+    reminders: ['Otrávený', 'Dnes zemřel'],
   },
   snitch: {
     name: 'Práskač',
-    ability:
-      'Přisluhovači začínají s informací o 3 postavách, které nejsou ve hře.',
+    ability: 'Každý Přisluhovač dostane 3 blafy.',
     firstNightReminder:
-      'Po informacích pro Přisluhovače probuďte každého Přisluhovače a ukažte mu tři žetony postav, které nejsou ve hře. Tyto postavy mohou být stejné nebo jiné než ty, které jste ukázali Démonovi i ostatním Přisluhovačům.',
+      'Probuďte každého Přisluhovače. Ukažte mu žeton TYTO POSTAVY NEJSOU VE HŘE. Ukažte mu 3 žetony postav, které nejsou ve hře.',
   },
   acrobat: {
     name: 'Akrobat',
     ability:
-      'Každou noc* vybereš 1 hráče: pokud tuto noc je nebo se stane opilým nebo otráveným, zemřeš.',
-    reminders: ['Mrtvý'],
-    otherNightReminder:
-      'Pokud je dobrý živý soused opilý nebo otrávený, hráč Akrobata zemře.',
+      'Každou noc* vybereš 1 hráče: zemřeš, pokud tento hráč je nebo se stane opilým nebo otráveným tuto noc.',
+    reminders: ['Mrtvý', 'Vybraný'],
+    otherNightReminder: 'Akrobat vybere 1 hráče.',
   },
   puzzlemaster: {
     name: 'Hádankář',
     ability:
-      '1 hráč je opilý, i když jsi mrtvý. Jednou za hru můžeš hádat, který. Dozvíš se, kdo je Démon, pokud to uhodneš. V opačném případě dostaneš nesprávnou informaci.',
-    reminders: ['Opilý', 'Guess used'],
+      '1 hráč je opilý, i když jsi mrtvý. Jednou za hru můžeš hádat, který. Pokud to uhodneš, dozvíš se, kdo je Démon. V opačném případě dostaneš nesprávnou informaci.',
+    reminders: ['Opilý', 'Hádaní provedeno'],
   },
   heretic: {
     name: 'Heretik',
     ability:
-      'Kdokoliv vyhraje, prohrává a kdokoliv prohraje, vyhrává (i když jsi mrtvý).',
+      'Kdokoli vyhraje, prohrává, a kdokoli prohraje, vyhrává (i když jsi mrtvý).',
   },
   damsel: {
     name: 'Kráska',
     ability:
-      'Všichni Přisluhovači vědí, že jsi ve hře. Pokud tě jednou za hru Přisluhovač veřejně uhodne, tvůj tým prohrává.',
-    reminders: ['Guess used'],
+      'Všichni Přisluhovači vědí, že Kráska je ve hře. Pokud tě Přisluhovač uhodne veřejně napoprvé, tvůj tým prohrává.',
+    reminders: ['Hádaní provedeno'],
     firstNightReminder:
-      'Probuďte všechny Přisluhovače, ukažte jim žeton TATO POSTAVA TĚ VYBRALA a poté žeton Krásky.',
+      'Během Informací pro Přisluhovače ukažte Přisluhovačům žeton Krásky. Pokud jste tak ještě neučinili, udělejte to teď. Pokud Krásku vybral Lovec, ukažte jí žeton JSI a žeton její nové postavy.',
     otherNightReminder:
-      'Pokud ji vybral Lovec, probuďte Krásku, ukažte jí žeton JSI a žeton Měšťana, který není ve hře.',
+      'Pokud Krásku vybral Lovec, ukažte jí žeton JSI a žeton její nové postavy.',
   },
   golem: {
     name: 'Golem',
     ability:
       'Nominovat můžeš jen jednou za hru. Když tak učiníš a nominovaný není Démon, zemře.',
-    reminders: ['Can not nominate'],
+    reminders: ['Nemůže nominovat'],
   },
   politician: {
-    name: 'Politician',
+    name: 'Politik',
     ability:
-      'Pokud jsi byl hráčem, který byl nejvíc zodpovědný za prohru svého týmu, změníš příslušnost a vyhráváš, i když jsi mrtvý.',
+      'Pokud jsi hráč, který byl nejvíce zodpovědný za prohru svého týmu, změníš příslušnost a vyhráváš (i když jsi mrtvý).',
   },
   widow: {
     name: 'Vdova',
     ability:
-      'Svou první noc nahlédneš do grimoáru a vybereš 1 hráče: je otrávený. Jeden dobrý hráč ví, že Vdova je ve hře.',
-    reminders: ['Poisoned'],
+      'Během první noci nahlédneš do grimoáru a vybereš 1 hráče: je otrávený. Jeden dobrý hráč ví, že Vdova je ve hře.',
+    reminders: ['Otrávený', 'Viděný'],
     remindersGlobal: ['Ví'],
     firstNightReminder:
-      'Ukažte Vdově grimoár na tak dlouho, jak potřebuje. Vdova ukáže na hráče, který je otrávený. Probuďte jednoho dobrého hráče. Ukažte mu žeton TYTO POSTAVY JSOU VE HŘE a poté žeton postavy Vdovy.',
+      'Ukažte jí grimoár na tak dlouho, jak potřebuje. Vdova vybere 1 hráče. Uspěte Vdovu. Probuďte hráče označeného žetonem VIDĚNÝ a ukažte mu žeton Vdovy.',
   },
   fearmonger: {
-    name: 'Strachotvůrce',
+    name: 'Vládce strachu',
     ability:
-      'Každou noc vybereš 1 hráče. Pokud ho nominuješ a je popraven, jeho tým prohrává. Všichni hráči vědí, když si vybereš nového hráče.',
-    reminders: ['Fear'],
+      'Každou noc vybereš 1 hráče: pokud ho nominuješ a je popraven, jeho tým prohrává. Všichni hráči vědí, zda sis vybral nového hráče.',
+    reminders: ['Strach'],
     firstNightReminder:
-      'Strachotvůrce ukáže na hráče. Položte žeton STRACH k tomuto hráči a oznamte, že schopností Strachotvůrce byl vybrán nový hráč.',
+      'Vládce strachu vybere 1 hráče. Oznamte, že Vládce strachu vybral hráče.',
     otherNightReminder:
-      'Strachotvůrce ukáže na hráče. Pokud je jiný než minulou noc, položte žeton STRACH k tomuto hráči a oznamte, že schopností Strachotvůrce byl vybrán nový hráč.',
+      'Vládce strachu vybere 1 hráče. Pokud je to jiný hráč než minulou noc, oznamte, že Vládce strachu vybral hráče.',
   },
   psychopath: {
     name: 'Psychopat',
     ability:
-      'Každý den, před nominacemi, můžeš veřejně vybrat hráče: ten zemře. Pokud jsi popraven, zemřeš, jenom když prohraješ kámen-nůžky-papír.',
+      'Každý den, před nominacemi, můžeš veřejně vybrat 1 hráče: ten zemře. Pokud jsi popraven, zemřeš, jenom když prohraješ kámen-nůžky-papír.',
   },
   goblin: {
     name: 'Skřet',
     ability:
-      'Pokud během své nominace veřejně prohlásíš, že jsi Skřet a jsi ten den popraven, tvůj tým vyhrává.',
-    reminders: ['Claimed'],
+      'Pokud jsi nominován a veřejně přitom prohlásíš, že jsi Skřet, a ten den jsi popraven, tvůj tým vyhrává.',
+    reminders: ['Řekl'],
   },
   mezepheles: {
     name: 'Mezefeles',
     ability:
       'Začínáš s informací o tajném slově. První dobrý hráč, který toto slovo vysloví, se v noci stane zlým.',
-    reminders: ['Turns evil', 'Bez schopnosti'],
-    firstNightReminder: 'Ukažte Mezefelovi jeho tajné slovo.',
+    reminders: ['Stává se zlým', 'Bez schopnosti'],
+    firstNightReminder: 'Ukažte mu tajné slovo.',
     otherNightReminder:
-      'Probuďte prvního dobrého hráče, který vyslovil Mezefelovo tajné slovo, a ukažte mu žeton JSI a poté signál palec dolů (zlo).',
+      'Pokud dobrý hráč vyslovil tajné slovo, probuďte ho. Ukažte mu žeton JSI a palec dolů.',
   },
   marionette: {
     name: 'Marioneta',
@@ -896,64 +880,64 @@ export const roleTranslationsCs: Record<string, RoleTranslation> = {
       'Myslíš si, že jsi na straně dobra, ale nejsi. Démon ví, kdo jsi. [Sousedíš s Démonem]',
     remindersGlobal: ['Je Marioneta'],
     firstNightReminder:
-      'Vyberte jednoho z dobrých hráčů sousedících s Démonem a položte k němu žeton JE MARIONETA. Probuďte Démona a ukažte mu Marionetu.',
+      'Probuďte Démona. Ukažte mu žeton TENTO HRÁČ JE a žeton Marionety. Ukažte na Marionetu.',
   },
   summoner: {
     name: 'Vyvolávač',
     ability:
-      'Dostaneš 3 blafy. Třetí noc vybereš hráče: stane se zlým Démonem dle tvé volby. [Žádný Démon]',
-    reminders: ['Night 1', 'Night 2', 'Night 3'],
+      'Dostaneš 3 blafy. Během třetí noci vybereš 1 hráče: stane se zlým Démonem dle tvé volby. [Žádný Démon]',
+    reminders: ['1. noc', '2. noc', '3. noc'],
     firstNightReminder:
-      'Ukažte žeton TYTO POSTAVY NEJSOU VE HŘE. Ukažte 3 žetony dobrých postav, které nejsou ve hře.',
+      'Ukažte mu žeton TYTO POSTAVY NEJSOU VE HŘE. Ukažte mu 3 žetony dobrých postav, které nejsou ve hře.',
     otherNightReminder:
-      'Je‑li třetí noc, probuďte Vyvolávače. Ukáže na hráče a na Démona na přehledu postav. Tento hráč se stane tímto Démonem.',
+      'Změňte žeton Vyvolávače na aktuální noc. Pokud je 3. noc, Vyvolávač vybere 1 hráče a 1 Démona. Uspěte Vyvolávače. Probuďte vybraného hráče. Ukažte mu žeton JSI a žeton Démona. Ukažte mu palec dolů.',
   },
   boomdandy: {
-    name: 'Boomdandy',
+    name: 'Bumprásk',
     ability:
-      'Pokud jsi popraven, všichni kromě 3 hráčů zemřou. O minutu později zemře hráč, na kterého ukazuje nejvíce ostatních.',
+      'Pokud jsi popravený, zemřou všichni hráči až na 3. Na odpočet od 10 do 1 zemře hráč, na kterého ukazuje nejvíce prstů.',
   },
   vizier: {
-    name: 'Vizír',
+    name: 'Vezír',
     ability:
-      'Všichni hráči vědí, že jsi Vizír. Nemůžeš zemřít ve dne. Pokud hlasovali dobří hráči, můžeš se rozhodnout někoho okamžitě popravit.',
-    firstNightReminder: 'Oznamte, který hráč je Vizír.',
+      'Všichni hráči vědí, že jsi Vezír. Nemůžeš zemřít ve dne. Pokud hlasoval některý dobrý hráč, můžeš nominovaného ihned popravit.',
+    firstNightReminder: 'Oznamte, který hráč je Vezír.',
   },
   organgrinder: {
-    name: 'Cvičitel opic',
+    name: 'Flašinetář',
     ability:
       'Všichni hráči mají během hlasování zavřené oči a počet hlasů je tajný. Každou noc si vybereš, jestli chceš být až do soumraku opilý.',
-    reminders: ['About To Die', 'Opilý'],
+    reminders: ['Před popravou', 'Opilý'],
     firstNightReminder:
-      'Probuďte Cvičitele opic. Pokud kývne hlavou (ano), označte ho žetonem OPILÝ. Pokud zavrtí hlavou (ne), tento žeton OPILÝ odstraňte.',
+      'Flašinetář buď přikývne, že chce být opilý, nebo zavrtí hlavou, že chce být střízlivý.',
     otherNightReminder:
-      'Probuďte Cvičitele opic. Pokud kývne hlavou (ano), označte ho žetonem OPILÝ. Pokud zavrtí hlavou (ne), tento žeton OPILÝ odstraňte.',
+      'Flašinetář buď přikývne, že chce být opilý, nebo zavrtí hlavou, že chce být střízlivý.',
   },
   boffin: {
-    name: 'Boffin',
+    name: 'Vědátor',
     ability:
-      'Démon (i když je opilý nebo otrávený) má schopnost dobré postavy, která není ve hře. Vy oba víte, o kterou jde.',
+      'Démon (i když je opilý nebo otrávený) má schopnost dobré postavy, která není ve hře. Oba víte, která to je.',
     firstNightReminder:
-      'Probuďte Boffina a ukažte mu žeton dobré postavy, jejíž schopnost má Démon. Boffina uspěte. Probuďte Démona, ukažte mu žeton Boffina a poté žeton dobré postavy, jejíž schopnost má.',
+      'Probuďte Vědátora a Démona. Ukažte jim žeton TATO POSTAVA TĚ VYBRALA a žeton Vědátora, pak žeton dobré postavy, která není ve hře.',
   },
   yaggababble: {
     name: 'Blabla Jaga',
     ability:
-      'Začínáš s informací o tajném rčení. Za každé jeho veřejné vyslovení, které ve dne učiníš, může zemřít jeden hráč.',
+      'Začínáš s informací o tajné větě. Za každé její veřejné vyslovení, které ve dne učiníš, může zemřít 1 hráč.',
     reminders: ['Mrtvý', 'Mrtvý', 'Mrtvý'],
-    firstNightReminder: 'Ukažte Blabla Jaze její tajnou frázi.',
+    firstNightReminder: 'Ukažte jí její tajnou frázi.',
     otherNightReminder:
-      'Vyberte počet hráčů až do počtu, kolikrát dnes Blabla Jaga veřejně pronesla svou tajnou frázi; tito hráči zemřou.',
+      'Za každé dnešní vyslovení tajné fráze Blabla Jagou může zemřít 1 hráč.',
   },
   lilmonsta: {
-    name: "Lil' Monsta",
+    name: 'Démoňátko',
     ability:
-      "Každou noc si Přisluhovači zvolí, kdo bude hlídat žeton Lil' Monsta a „bude Démonem“. Každou noc* zemře 1 hráč. [+1 Přisluhovač]",
+      'Každou noc si Přisluhovači zvolí, kdo bude hlídat Démoňátko a bude Démonem. Každou noc* může zemřít 1 hráč. [+1 Přisluhovač]',
     remindersGlobal: ['Je Démon', 'Mrtvý'],
     firstNightReminder:
-      "Probuďte všechny Přisluhovače najednou a nechte je hlasovat ukazováním na toho, kdo má hlídat Lil' Monsta.",
+      'Probuďte Přisluhovače. Vyberou 1 hráče. Uspěte Přisluhovače. Probuďte vybraného hráče. Ukažte mu žeton JSI a žeton Démoňátka.',
     otherNightReminder:
-      "Probuďte všechny Přisluhovače najednou a nechte je hlasovat ukazováním na toho, kdo má hlídat Lil' Monsta. Poté vyberte hráče, který zemře.",
+      'Probuďte Přisluhovače. Vyberou 1 hráče. Uspěte Přisluhovače. Probuďte vybraného hráče. Ukažte mu žeton JSI a žeton Démoňátka. Může zemřít 1 hráč.',
   },
   kazali: {
     name: 'Kazali',
@@ -961,40 +945,38 @@ export const roleTranslationsCs: Record<string, RoleTranslation> = {
       'Každou noc* vybereš 1 hráče: ten zemře. [Vybereš si, kteří hráči jsou jací Přisluhovači. -? až +? Podivínů]',
     reminders: ['Mrtvý'],
     firstNightReminder:
-      'Kazali ukáže na hráče a na Přisluhovače na přehledu postav. Udělá to tolikrát, kolik má být ve hře Přisluhovačů. Změňte žetony těchto hráčů na zvolené žetony Přisluhovačů. Probuďte tyto hráče, ukažte jim žeton JSI, jejich nové žetony Přisluhovačů a palec dolů.',
-    otherNightReminder: 'Kazali ukáže na hráče. Tento hráč zemře.',
+      'Kazali určí, kteří hráči budou kterými Přisluhovači. Probuďte postupně každého z nich. Ukažte mu žeton JSI a žeton Přisluhovače. Ukažte mu palec dolů.',
+    otherNightReminder: 'Kazali vybere 1 hráče.',
   },
   lleech: {
     name: 'Pijavice',
     ability:
-      'Každou noc* vybereš 1 hráče: ten zemře. Začínáš výběrem 1 živého hráče: je otrávený a ty zemřeš, jen pokud zemře tento hráč.',
-    reminders: ['Mrtvý', 'Poisoned'],
-    firstNightReminder:
-      'Pijavice ukáže na hráče. Položte k němu žeton OTRÁVENÝ.',
-    otherNightReminder: 'Pijavice ukáže na hráče. Tento hráč zemře.',
+      'Každou noc* vybereš 1 hráče: ten zemře. Začínáš výběrem 1 živého hráče: je otrávený. Zemřeš tehdy a jen tehdy, když je tento hráč mrtvý.',
+    reminders: ['Mrtvý', 'Otrávený'],
+    firstNightReminder: 'Pijavice vybere 1 hráče.',
+    otherNightReminder: 'Pijavice vybere 1 hráče.',
   },
   ojo: {
-    name: 'Ojo',
+    name: 'Oko',
     ability:
       'Každou noc* vybereš postavu: ta zemře. Pokud není ve hře, vypravěč rozhodne o tom, kdo zemře.',
     reminders: ['Mrtvý'],
-    otherNightReminder:
-      'Ojo ukáže na postavu na přehledu. Pokud je ve hře, hráč s touto postavou zemře. Pokud není ve hře, vypravěč zvolí, kdo zemře místo ní.',
+    otherNightReminder: 'Oko vybere 1 postavu.',
   },
   alhadikhia: {
     name: 'Al-Hadichia',
     ability:
-      'Každou noc* vybereš 3 hráče (všichni se dozví které): každý se v tichosti rozhodne, jestli chce žít nebo zemřít, ale pokud si všichni vyberou život, všichni zemřou.',
-    reminders: ['1', '2', '3', 'Chose death', 'Chose life'],
+      'Každou noc* můžeš vybrat 3 hráče (všichni se dozví koho): každý se v tichosti rozhodne, jestli chce žít nebo zemřít. Pokud všichni žijí, všichni zemřou.',
+    reminders: ['1', '2', '3'],
     otherNightReminder:
-      'Al‑Hadichia vybere 3 hráče. Oznámte prvního, probuďte ho a nechte ho kývnout hlavou (ano) pro život nebo zavrtět hlavou (ne) pro smrt; podle toho ho zabijte nebo oživte, pak ho uspěte a oznamte dalšího hráče. Pokud jsou po tomto všichni 3 naživu, všichni 3 zemřou.',
+      'Al-Hadichia vybere 3 hráče. Postupně probuďte každého vybraného hráče. Přikývne, nebo zavrtí hlavou. Než probudíte dalšího hráče, uspěte ho.',
   },
   legion: {
     name: 'Legie',
     ability:
-      'Každou noc* může zemřít 1 hráč. Pokud pro popravu hlasují jen zlí hráči, poprava nebude úspěšná. Jevíš se také jako Přisluhovač. [Většina hráčů jsou Legie.]',
-    reminders: ['Mrtvý', 'About to die'],
-    otherNightReminder: 'Vyberte hráče, tento hráč zemře.',
+      'Každou noc* může zemřít 1 hráč. Pokud pro popravu hlasují jen zlí hráči, nebude úspěšná. Jevíš se také jako Přisluhovač. [Většina hráčů jsou Legie.]',
+    reminders: ['Mrtvý', 'Před popravou'],
+    otherNightReminder: 'Může zemřít 1 hráč.',
   },
   lordoftyphon: {
     name: 'Pán bouře',
@@ -1002,89 +984,89 @@ export const roleTranslationsCs: Record<string, RoleTranslation> = {
       'Každou noc* vybereš 1 hráče: ten zemře. [Zlí hráči sedí vedle sebe a ty jsi uprostřed. +1 Přisluhovač, -? až +? Podivínů]',
     reminders: ['Mrtvý'],
     firstNightReminder:
-      'Probuďte hráče sedící po obou stranách Démona. Ukažte jim žeton JSI, žeton Přisluhovače, kterým se stali, a palec dolů, aby bylo jasné, že jsou zlí.',
-    otherNightReminder: 'Pán bouře ukáže na hráče. Tento hráč zemře.',
+      'Probuďte sousedy Pána bouře. Ukažte jim žeton JSI a žeton Přisluhovače. Ukažte jim palec dolů.',
+    otherNightReminder: 'Pán bouře vybere 1 hráče.',
   },
   leviathan: {
-    name: 'Leviathan',
+    name: 'Leviatan',
     ability:
-      'Pokud jsou popraveni více než jeden dobrý hráč, vyhráváš. Všichni hráči vědí, že je ve hře Leviathan. Po 5. dni vyhrává zlo.',
+      'Pokud je popravených víc dobrých hráčů než 1, zlo vyhrává. Všichni hráči vědí, že jsi ve hře. Zlo vyhrává na konci 5. dne.',
     reminders: [
-      'Day 1',
-      'Day 2',
-      'Day 3',
-      'Day 4',
-      'Day 5',
-      'Good player executed',
+      '1. den',
+      '2. den',
+      '3. den',
+      '4. den',
+      '5. den',
+      'Dobrý hráč popraven',
     ],
-    firstNightReminder:
-      'Položte žeton Leviathana „Den 1“. Oznámte: „Leviathan je ve hře, je Den 1.“',
-    otherNightReminder: 'Posuňte žeton dne Leviathana na další den.',
+    firstNightReminder: 'Oznamte, že je ve hře Leviatan.',
+    otherNightReminder:
+      'Změňte žeton Leviatana na aktuální den. Můžete oznámit, že je ve hře Leviatan.',
   },
   riot: {
-    name: 'Riot',
+    name: 'Buřič',
     ability:
-      'Nominovaní hráči zemřou, ale mohou okamžitě znovu nominovat (třetí den musí). Po 3. dni vyhrává zlo. [Všichni Přisluhovači jsou Riot]',
+      'Třetí den se z Přisluhovačů stávají Buřiči, nominovaní hráči umírají a musí ihned nominovat dalšího hráče. Toto musí nastat.',
     otherNightReminder:
-      'Přesuňte žeton Riot na příslušný den. Pokud je 3. noc, můžete probudit Přisluhovače. Ukažte jim žeton JSI a žeton Riot.',
+      'Změňte žeton Buřiče na aktuální den. Pokud je 3. noc, můžete probudit Přisluhovače. Ukažte jim žeton JSI a žeton Buřiče.',
+    reminders: ['1. den', '2. den', '3. den'],
   },
   gangster: {
     name: 'Gangster',
     ability:
-      'Jednou za den můžeš zabít živého souseda, pokud s tím tvůj druhý živý soused souhlasí.',
+      'Jednou za den můžeš zabít 1 svého živého souseda, pokud s tím bude tvůj druhý živý soused souhlasit.',
   },
   gnome: {
-    name: 'Gnome',
+    name: 'Trpaslík',
     ability:
-      'Všichni hráči na začátku vědí o jednom hráči tvé příslušnosti. Můžeš se rozhodnout zabít kohokoli, kdo ho nominuje.',
+      'Každý hráč začíná s informací o 1 hráči tvé příslušnosti. Můžeš zabít kohokoli, kdo ho nominuje.',
     reminders: ['Amigo'],
   },
   steward: {
-    name: 'Steward',
+    name: 'Správce',
     ability: 'Začínáš s informací o 1 dobrém hráči.',
-    reminders: ['Know'],
-    firstNightReminder: 'Ukažte na označeného hráče.',
+    reminders: ['Viděný'],
+    firstNightReminder: 'Ukažte na hráče označeného žetonem VIDĚNÝ.',
   },
   knight: {
     name: 'Rytíř',
     ability: 'Začínáš s informací o 2 hráčích, kteří nejsou Démon.',
-    reminders: ['Know', 'Know'],
-    firstNightReminder: 'Ukažte na 2 označené hráče.',
+    reminders: ['Viděný', 'Viděný'],
+    firstNightReminder: 'Ukažte na oba hráče označené žetony VIDĚNÝ.',
   },
   shugenja: {
-    name: 'Shugenja',
+    name: 'Šugendža',
     ability:
-      'Začínáš s informací o tom, jestli nejbližší zlý hráč k tobě sedí po nebo proti směru hodinových ručiček. V případě stejné vzdálenosti je informace libovolná.',
-    firstNightReminder:
-      'Pokud nejbližší zlý hráč sedí ve směru hodinových ručiček, ukážte vodorovně prstem tím směrem. Pokud nejbližší zlý hráč sedí proti směru hodinových ručiček, ukážte vodorovně prstem tím směrem. Pokud jsou dva nejbližší zlí hráči stejně daleko, ukážte vodorovně prstem libovolným směrem.',
+      'Začínáš s informací, jestli nejbližší zlý hráč sedí po tvé levici nebo pravici. V případě stejné vzdálenosti dostaneš libovolný směr.',
+    firstNightReminder: 'Ukažte po směru, nebo proti směru hodinových ručiček.',
   },
   highpriestess: {
     name: 'Velekněžka',
     ability:
       'Každou noc se dozvíš, se kterým hráčem by sis měla podle vypravěče promluvit.',
-    firstNightReminder: 'Ukažte na hráče.',
-    otherNightReminder: 'Ukažte na hráče.',
+    firstNightReminder: 'Ukažte na 1 hráče.',
+    otherNightReminder: 'Ukažte na 1 hráče.',
   },
   alsaahir: {
-    name: 'Alsaahir',
+    name: 'Alsahir',
     ability:
-      'Každý den, když veřejně uhodneš, kteří hráči jsou Přisluhovači a Démoni, dobro vyhrává.',
+      'Každý den, pokud veřejně správně uhodneš, kteří hráči jsou Přisluhovači a kdo je Démon, dobro vyhrává.',
   },
   princess: {
     name: 'Princezna',
     ability:
       'Během svého prvního dne: pokud nominuješ hráče, který je popraven, Démon tu noc nezabíjí.',
-    reminders: ["Doesn't Kill"],
+    reminders: ['Nezabíjí'],
     otherNightReminder:
-      'Pokud byl dnes první den Princezny a nominovala a popravila hráče, Démon tuto noc nezabíjí.',
+      'Pokud Princezna dnes nominovala hráče, který byl popraven, probuďte Démona jako obvykle, ale nikdo kvůli jeho schopnosti nezemře.',
   },
   banshee: {
     name: 'Smrtonoška',
     ability:
-      'Pokud tě zabije Démon, všichni se to dozvědí. Od té chvíle můžeš nominovat dvakrát i hlasovat dvakrát v každé nominaci.',
-    reminders: ['Has Ability'],
+      'Pokud tě zabije Démon, všichni se to dozvědí. Od té chvíle můžeš nominovat dvakrát za den a v každé nominaci dvakrát hlasovat.',
+    reminders: ['Má schopnost'],
     otherNightReminder:
-      'Pokud Smrtonoška zemřela rukou Démona, oznamte, že Smrtonoška zemřela.',
+      'Pokud dnes v noci Smrtonošku zabil Démon, oznamte, že Smrtonoška zemřela.',
   },
   hermit: {
     name: 'Poustevník',
@@ -1094,185 +1076,186 @@ export const roleTranslationsCs: Record<string, RoleTranslation> = {
   plaguedoctor: {
     name: 'Morový doktor',
     ability: 'Když zemřeš, vypravěč získává schopnost Přisluhovače.',
-    reminders: ['Storyteller Ability'],
+    reminders: ['Schopnost vypravěče'],
     otherNightReminder:
-      'Pokud Morový doktor zemřel, vypravěč získal schopnost Přisluhovače. Pokud jste tak již neučinili, udělejte to teď.',
+      'Pokud Morový doktor zemřel, vypravěč získal schopnost Přisluhovače. Pokud jste tak ještě neučinili, udělejte to teď.',
   },
   hatter: {
     name: 'Kloboučník',
     ability:
-      'Pokud jsi dnes ve dne nebo v noci zemřel, mohou si hráči Přisluhovačů a Démona zvolit nové postavy Přisluhovačů a Démona, kterými budou.',
-    reminders: ['Tea Party Tonight'],
+      'Pokud jsi tento den nebo tuto noc zemřel, Přisluhovači a Démon si můžou zvolit nové postavy Přisluhovačů a Démona, kterými se stanou.',
+    reminders: ['Čajový dýchánek'],
     otherNightReminder:
-      'Probuďte Přisluhovače a Démona. Každý z nich buď zavrtí hlavou (ne), nebo ukáže na jinou postavu stejného typu, jako je ta jejich současná. Pokud by druhý hráč skončil se stejnou postavou jako někdo jiný, zavrťte hlavou a gestem ho vyzvěte, aby si vybral znovu. Změňte každému hráči postavu na tu, kterou si zvolil.',
+      'Pokud Kloboučník zemřel, probuďte Přisluhovače a Démony. Každý z nich může vybrat novou postavu. Pokud tak učiní, ukažte mu žeton JSI a žeton jeho nové postavy.',
   },
   zealot: {
     name: 'Fanatik',
     ability:
-      'Pokud je naživu 5 nebo více hráčů, musíš hlasovat při každé nominaci.',
+      'Pokud je naživu alespoň 5 hráčů, musíš hlasovat pro každou nominaci.',
   },
   harpy: {
     name: 'Harpyje',
     ability:
-      'Každou noc vybereš 2 hráče: zítra je první z nich „posedlý“ představou, že ten druhý je zlý, nebo může jeden či oba zemřít.',
-    reminders: ['Mad', '2nd'],
+      'Každou noc vybereš 2 hráče: následující den je první z nich posedlý, že ten druhý je zlý, jinak může jeden z nich nebo oba zemřít.',
+    reminders: ['Posedlý', 'Druhý'],
     firstNightReminder:
-      'Harpyje ukáže na dva hráče. Probuďte prvního hráče, na kterého ukázala, ukažte mu žeton TATO POSTAVA TĚ VYBRALA, poté žeton Harpyje a nakonec ukažte na druhého hráče, na kterého Harpyje ukázala.',
+      'Harpyje vybere 2 hráče. Uspěte Harpyji. Probuďte prvního vybraného hráče. Ukažte mu žeton TATO POSTAVA TĚ VYBRALA a žeton Harpyje, pak ukažte na druhého vybraného hráče.',
     otherNightReminder:
-      'Harpyje ukáže na dva hráče. Probuďte prvního hráče, na kterého ukázala, ukažte mu žeton TATO POSTAVA TĚ VYBRALA, poté žeton Harpyje a nakonec ukažte na druhého hráče, na kterého Harpyje ukázala.',
+      'Harpyje vybere 2 hráče. Uspěte Harpyji. Probuďte prvního vybraného hráče. Ukažte mu žeton TATO POSTAVA TĚ VYBRALA a žeton Harpyje, pak ukažte na druhého vybraného hráče.',
   },
   wizard: {
     name: 'Čaroděj',
     ability:
-      'Jednou za hru si můžeš něco přát. Pokud se splní, může mít svou cenu a může zanechat stopu.',
+      'Jednou za hru si můžeš něco přát. Pokud se přání splní, může mít svou cenu a může zanechat stopu.',
     reminders: ['?', '?'],
     firstNightReminder:
-      'Pokud si Čaroděj přeje něco, co vyžaduje akci v noci, proveďte tyto akce.',
+      'Udělejte vše potřebné, aby se naplnila schopnost Čaroděje.',
     otherNightReminder:
-      'Pokud si Čaroděj přeje něco, co vyžaduje akci v noci, proveďte tyto akce.',
+      'Udělejte vše potřebné, aby se naplnila schopnost Čaroděje.',
   },
   xaan: {
     name: 'Xaan',
     ability:
-      'V noci X jsou všichni Měšťané otráveni a otrava trvá až do soumraku. [X Podivínů]',
-    reminders: ['Night 1', 'Night 2', 'Night 3', 'X'],
-    firstNightReminder:
-      'Přidejte do grimoáru Xaanův žeton „Noc 1“. Pokud je X rovno 1, přidejte také žeton „X“.',
+      'Během noci X jsou všichni Měšťané až do soumraku otráveni. [X Podivínů]',
+    reminders: ['1. noc', '2. noc', '3. noc', 'X'],
+    firstNightReminder: 'Pokud je X rovno 1, označte Xaana žetonem X.',
     otherNightReminder:
-      'Změňte Xaanův žeton noci na odpovídající noc. Pokud je dnešní noc nocí X, přidejte žeton „X“.',
+      'Změňte žeton noci u Xaana na aktuální noc. Pokud je X-tá noc, označte Xaana žetonem X.',
   },
   wraith: {
     name: 'Přízrak',
-    ability:
-      'Můžeš se rozhodnout v noci otevřít oči. Probouzíš se vždy, když se probouzejí ostatní zlí hráči.',
+    ability: 'V noci můžeš otevírat oči. Budíš se s ostatními zlými hráči.',
     firstNightReminder:
-      'Budete‑li tuto noc probouzet zlé hráče, probouzejte zároveň i Přízrak.',
+      'Probouzejte Přízrak pokaždé, když se probouzejí ostatní zlí hráči.',
     otherNightReminder:
-      'Budete‑li tuto noc probouzet zlé hráče, probouzejte zároveň i Přízrak.',
+      'Probouzejte Přízrak pokaždé, když se probouzejí ostatní zlí hráči.',
   },
   cacklejack: {
-    name: 'Cacklejack',
-    ability:
-      'Každý den vybereš 1 hráče: dnes v noci se jinému hráči změní postava.',
-    reminders: ['Not Me'],
+    name: 'Škleboun',
+    ability: 'Každý den vybereš 1 hráče: jiný hráč dnes v noci změní postavu.',
+    reminders: ['Já ne'],
     otherNightReminder:
-      'Nahraďte žeton postavy libovolného hráče (kromě toho, kterého si dnes vybral Cacklejack) jiným žetonem postavy. Probuďte tohoto hráče a ukažte mu žeton JSI a jeho nový žeton postavy.',
+      'Před svítáním vyberte hráče, který není označen žetonem JÁ NE. Probuďte ho. Ukažte mu žeton JSI a žeton jeho nové postavy.',
   },
   tor: {
     name: 'Tor',
     ability:
-      'Hráči neznají svou Postavu ani Příslušnost. Dozvídají se je když zemřou.',
+      'Hráči neznají svou postavu ani příslušnost. Dozvídají se je, když zemřou.',
     firstNightReminder:
-      'Vynechejte informace pro Přisluhovače a informace pro Démona.',
+      'Přeskočte Informace pro Přisluhovače i Informace pro Démona.',
     otherNightReminder:
-      'Pokud hráč zemře v noci, probuďte ho, ukažte mu žeton JSI, jeho žeton postavy, znovu žeton JSI a nakonec palec nahoru nebo palec dolů.',
+      'Pokud dnes v noci zemřel nějaký hráč, ukažte mu žeton JSI, žeton jeho postavy a palec nahoru, nebo dolů.',
   },
   bigwig: {
-    name: 'Velké zvíře',
+    name: 'Big Wig',
     ability:
-      "Každý nominovaný si zvolí hráče: až do hlasování může mluvit pouze obhájce & je 'Posedlý' představou, že nominovaný je dobrý, jinak může zemřít.",
+      'Každý nominovaný si zvolí hráče: až do hlasování může mluvit pouze tento hráč a je „posedlý“ představou, že nominovaný je dobrý, jinak může zemřít.',
   },
   // === FABLED ROLES ===
   angel: {
     name: 'Anděl',
     ability:
-      'Tomu, kdo je nejvíce zodpovědný za smrt nového hráče, se může stát něco špatného.',
-    reminders: ['Chránit', 'Něco špatného'],
+      'Něco zlého se může přihodit komukoli, kdo ponese největší zodpovědnost za smrt nováčka.',
+    reminders: ['Chráněný', 'Něco zlého'],
     firstNightReminder: 'Oznamte, kteří hráči jsou chráněni Andělem.',
   },
   buddhist: {
-    name: 'Budha',
-    ability: 'Během prvních 2 minut každého dne nesmějí zkušení hráči mluvit.',
-    firstNightReminder: 'Oznamte, kteří hráči jsou ovlivněni Budhou.',
+    name: 'Buddhista',
+    ability: 'Zkušení hráči nesmí první 2 minuty každého dne mluvit.',
+    firstNightReminder: 'Oznamte, kterých hráčů se týká Buddhista.',
   },
   deusexfiasco: {
-    name: 'Deus ex Fiasco',
+    name: 'Deus Ex Fiasco',
     ability:
-      'Alespoň jednou za hru udělá Vypravěč chybu, opraví ji a veřejně se k ní přizná.',
+      'Alespoň jednou za hru musí vypravěč udělat chybu, napravit ji a veřejně se k tomu přiznat.',
+    reminders: ['Ups'],
   },
   djinn: {
     name: 'Džin',
-    ability: 'Použij speciální pravidlo Džina. Všichni hráči vědí, jaké je.',
+    ability: 'Platí zvláštní pravidlo Džina. Všichni hráči vědí, jaké to je.',
   },
   doomsayer: {
-    name: 'Věštec zkázy',
+    name: 'Zvěstovatel konce',
     ability:
-      'Pokud žijí 4 nebo více hráčů, každý živý hráč může veřejně zvolit (jednou za hru), že hráč stejné Příslušnosti zemře.',
+      'Jsou-li naživu alespoň 4 hráči, každý živý hráč může jednou za hru veřejně zvolit, že hráč stejné příslušnosti zemře.',
   },
   duchess: {
     name: 'Vévodkyně',
     ability:
-      'Každý den se tě mohou 3 hráči rozhodnout navštívit. V noci* se každý návštěvník dozví, kolik návštěvníků je zlých, ale 1 dostane falešnou informaci.',
+      'Každý den tě můžou navštívit až 3 hráči. V noci* se všichni návštěvníci dozvědí, kolik z nich je zlých; 1 z nich však obdrží falešnou informaci.',
     reminders: ['Návštěvník', 'Falešná informace'],
     otherNightReminder:
-      'Probuďte každého hráče označeného „Návštěvník" nebo „Falešná informace" jednoho po druhém. Ukažte jim žeton Vévodkyně, pak prsty (1, 2, 3) odpovídající počtu zlých hráčů označených „Návštěvník" nebo, pokud budíte hráče označeného „Falešná informace", ukažte jim libovolný počet prstů kromě počtu zlých hráčů označených „Návštěvník".',
+      'Jednoho po druhém: probuďte každého hráče označeného žetonem NÁVŠTĚVNÍK nebo FALEŠNÁ INFORMACE. Ukažte mu žeton TATO POSTAVA TĚ VYBRALA a žeton Vévodkyně, pak ukažte počet prstů.',
   },
   ferryman: {
     name: 'Převozník',
     ability:
-      'V poslední den obdrží všichni mrtví hráči zpět svůj hlasovací žeton.',
+      'V poslední den všichni mrtví hráči znovu získávají svůj poslední hlas.',
   },
   fibbin: {
-    name: 'Lhář',
-    ability: 'Jednou za hru může 1 dobrý hráč dostat falešnou informaci.',
-    reminders: ['Použito'],
+    name: 'Fibbin',
+    ability: 'Jednou za hru může 1 dobrý hráč dostat nesprávnou informaci.',
+    reminders: ['Bez schopnosti'],
   },
   fiddler: {
     name: 'Houslista',
     ability:
-      'Jednou za hru si Démon tajně zvolí protivníka: všichni hráči zvolí, který z těchto 2 hráčů vyhraje.',
+      'Jednou za hru Démon tajně vybere 1 hráče opačné příslušnosti: všichni hráči poté zvolí, který z těch dvou vyhrává.',
   },
   hellslibrarian: {
-    name: 'Pekelná knihovnice',
+    name: 'Pekelný knihovník',
     ability:
-      'Tomu, kdo mluví, když Vypravěč požádal o ticho, se může stát něco špatného.',
-    reminders: ['Něco špatného'],
+      'Něco zlého se může stát komukoli, kdo promluví, když vypravěč požádá o ticho.',
+    reminders: ['Něco zlého'],
   },
   revolutionary: {
     name: 'Revolucionář',
     ability:
-      '2 sousedící hráči jsou známí jako stejné Příslušnosti. Jednou za hru se jeden z nich může registrovat falešně.',
-    reminders: ['Použito'],
+      'O 2 sousedících hráčích se ví, že mají stejnou příslušnost. Jednou za hru se 1 z nich jeví falešně.',
+    reminders: ['Jeví se falešně?', 'Spojenec'],
   },
   sentinel: {
     name: 'Strážný',
-    ability: 'Ve hře může být o 1 Podivína více nebo méně.',
+    ability: 'Ve hře může být o jednoho Podivína více nebo méně.',
   },
   spiritofivory: {
-    name: 'Duch slonoviny',
-    ability: 'Nemůže být více než 1 extra zlý hráč.',
-    reminders: ['Žádné extra zlo'],
+    name: 'Duch nevinnosti',
+    ability: 'Ve hře nemůže být více než 1 zlý hráč navíc.',
+    reminders: ['Žádné další zlo'],
   },
   toymaker: {
     name: 'Hračkář',
     ability:
-      'Démon se může rozhodnout neútočit a musí to udělat alespoň jednou za hru. Zlí hráči dostanou normální počáteční informace.',
-    reminders: ['Poslední noc: Bez útoku'],
+      'Démon se může rozhodnout, že nezaútočí; musí tak učinit alespoň jednou za hru. Zlí hráči obdrží na začátku hry standardní informace.',
+    reminders: ['Poslední noc: bez útoku'],
     firstNightReminder:
-      'Proveďte informace pro Přisluhovače a informace pro Démona, i když je ve hře méně než 7 hráčů.',
+      'Proveďte Informace pro Přisluhovače a Informace pro Démona, přestože je ve hře méně než 7 hráčů.',
     otherNightReminder:
-      'Pokud je to noc, kdy by útok Démona mohl ukončit hru, a Démon je označen „Poslední noc: Bez útoku", pak Démon dnes v noci nejedná. (Nebuďte ho.)',
+      'Pokud by útok Démona mohl ukončit hru a Démon je označen žetonem POSLEDNÍ NOC: BEZ ÚTOKU, Démona neprobouzejte.',
   },
   // === LORIC ROLES ===
   bootlegger: {
     name: 'Pašerák',
-    ability: 'Tento scénář má homebrew postavy nebo pravidla.',
+    ability: 'Tento skript obsahuje vlastní (homebrew) postavy nebo pravidla.',
+    reminders: ['?'],
   },
   gardener: {
     name: 'Zahradník',
-    ability: 'Vypravěč přiřadí 1 nebo více hráčům jejich postavy.',
+    ability: 'Vypravěč přiřadí 1 nebo více hráčům postavy.',
   },
   stormcatcher: {
-    name: 'Lapač bouří',
+    name: 'Krotitel živlů',
     ability:
-      'Pojmenuj dobrou postavu. Pokud je ve hře, může zemřít pouze popravou, ale zlí hráči se dozví, který hráč to je.',
+      'Řekni dobrou postavu. Pokud je ve hře, může zemřít pouze popravou, ale zlí hráči se dozvědí, který hráč to je.',
     firstNightReminder:
-      'Na začátku noci oznamte, která postava je chycena bouří. Pokud je ve hře, označte tohoto hráče jako CHYCENÝ BOUŘÍ. Probuďte každého zlého hráče a ukažte mu žeton postavy, pak označeného hráče. Pokud není ve hře, probuďte každého zlého hráče, ukažte jim žeton TYTO POSTAVY NEJSOU VE HŘE a příslušný žeton postavy.',
+      'Oznamte, která postava je spoutaná bouří. Pokud je tato postava ve hře, označte jejího hráče žetonem SPOUTANÝ BOUŘÍ. Probuďte každého zlého hráče a ukažte mu žeton této postavy, pak označeného hráče. Pokud tato postava ve hře není, probuďte každého zlého hráče a ukažte mu žeton TYTO POSTAVY NEJSOU VE HŘE a žeton dané postavy.',
+    reminders: ['Spoutaný bouří'],
   },
   zenomancer: {
     name: 'Zenomancer',
     ability:
-      'Jeden nebo více hráčů má každý cíl. Když je dosaženo, tento hráč se dozví kus pravdivé informace.',
+      'Jeden nebo více hráčů má svůj cíl. Když ho hráč splní, dozví se 1 pravdivou informaci.',
+    reminders: ['Cíl'],
   },
   hindu: {
     name: 'Hindu',
@@ -1281,23 +1264,23 @@ export const roleTranslationsCs: Record<string, RoleTranslation> = {
   },
   pope: {
     name: 'Papež',
-    ability:
-      'Ve hře jsou duplicitní dobré postavy. Mohou být také blafy.',
+    ability: 'Ve hře jsou duplicitní dobré postavy. Mohou to být také blafy.',
   },
   godofug: {
     name: 'Bůh Ug',
     ability:
-      'Jeden Ug klobouk. Kdo nosit Ug klobouk, smět říkat jen jeden zvuk naráz, ale hlasovat dvakrát. Když selhat, předat Ug klobouk.',
+      'Vem Ug fez. Když máš Ug fez, smíš říct jen raz zvuk, však smíš dát dva hlas. Kdo zle to dá, Ug fez dál jde.',
+    reminders: ['Ug Fez'],
   },
   knaves: {
-    name: 'Šibalové',
+    name: 'Spodci',
     ability:
-      'Jsou 2 vypravěči: jeden lže a jeden mluví pravdu. Jednou za hru, za soumraku, si mohou vyměnit role.',
+      'Jsou dva vypravěči: jeden lže a druhý říká pravdu. Jednou za hru, za soumraku, si můžou role prohodit.',
   },
   ventriloquist: {
     name: 'Břichomluvec',
     ability:
-      'Pokud je hráč během své nominace posedlý představou, že je dosud nepoužitou postavou, nemusí zemřít, je-li ten den popraven.',
+      'Pokud je nominovaný hráč posedlý novou postavou během nominace, nemusí po popravě zemřít.',
     reminders: ['Posedlý'],
   },
 }
