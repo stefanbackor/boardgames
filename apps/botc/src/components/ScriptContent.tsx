@@ -4,6 +4,7 @@ import { TeamSection } from '@/components/script/TeamSection'
 import { NightFirstSetup } from '@/components/script/NightFirstSetup'
 import { NightOtherSetup } from '@/components/script/NightOtherSetup'
 import { PlayerCountTable } from '@/components/script/PlayerCountTable'
+import { TokenInventory } from '@/components/script/TokenInventory'
 import { Footer } from '@/components/Footer'
 import type { Role } from '@/types'
 import type { PrintSections } from '@/components/PrintDropdown'
@@ -184,6 +185,9 @@ export function ScriptContent({
 
         {/* Player Count Table */}
         <PlayerCountTable />
+
+        {/* Which box each character's tokens come from, for the Storyteller */}
+        <TokenInventory roles={view.roles} />
       </Flex>
 
       {/* First Night Section */}
