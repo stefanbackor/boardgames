@@ -1,8 +1,9 @@
 import { Text, View } from '@react-pdf/renderer'
-import type { Team } from '@/constants'
 import { formatRoleDisplayName } from '@/utils/roleDisplayName'
 import {
   buildTokenInventory,
+  columnOwnTeam,
+  TOKEN_COLUMN_TEAMS,
   TOKEN_SOURCE_BULLETS,
 } from '@/utils/tokenInventory'
 import { PdfRoleImage } from './PdfRoleImage'
@@ -30,7 +31,7 @@ export function PdfTokenInventory({ data }: PdfTokenInventoryProps) {
         <Text style={styles.teamLabel}>{labels.tokens}</Text>
         <View style={styles.rule} />
       </View>
-      {inventory.map(({ source, characters, columns, reminders }) => (
+      {inventory.map(({ source, characters, columns, reminders }, i) => (
         <View key={source} style={styles.tokenSource} wrap={false}>
           <View style={styles.tokenSourceHeader}>
             <Text style={styles.tokenSourceName}>
@@ -46,14 +47,20 @@ export function PdfTokenInventory({ data }: PdfTokenInventoryProps) {
           <View style={styles.tokenColumns}>
             {columns.map((column, index) => (
               <View key={index} style={styles.tokenColumn}>
-                {column.length > 0 && (
+                {/* The first source names the columns for all of them */}
+                {(i === 0 || columnOwnTeam(column, index)) && (
                   <Text style={styles.tokenColumnLabel}>
-                    {labels.teams[column[0].role.team as Team]}
+                    {
+                      labels.teams[
+                        columnOwnTeam(column, index) ??
+                          TOKEN_COLUMN_TEAMS[index]
+                      ]
+                    }
                   </Text>
                 )}
                 {column.map(({ role, reminders: count }) => (
                   <View key={role.id} style={styles.tokenRow}>
-                    <PdfRoleImage image={role.image} size={18} />
+                    <PdfRoleImage image={role.image} size={16} />
                     <Text style={{ flex: 1 }}>
                       {formatRoleDisplayName(role, showEnglishNames)}
                     </Text>

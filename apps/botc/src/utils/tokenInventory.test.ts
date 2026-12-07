@@ -3,6 +3,7 @@ import { roles as catalog } from '@/data/roles.en'
 import type { ParsedRole } from '@/types'
 import {
   buildTokenInventory,
+  columnOwnTeam,
   reminderCountOf,
   tokenSourceOf,
 } from './tokenInventory'
@@ -109,5 +110,21 @@ describe('buildTokenInventory', () => {
     const [bmr] = buildTokenInventory([official('grandmother')])
 
     expect(bmr.columns.map((column) => column.length)).toEqual([1, 0, 0, 0])
+  })
+})
+
+describe('columnOwnTeam', () => {
+  it('is null where the column holds the team the header names', () => {
+    const [tb] = buildTokenInventory([official('imp'), official('scapegoat')])
+    expect(columnOwnTeam(tb.columns[3], 3)).toBeNull()
+    expect(columnOwnTeam(tb.columns[0], 0)).toBeNull()
+  })
+
+  it('names the team of a column the header does not describe', () => {
+    const [fabled] = buildTokenInventory([official('spiritofivory')])
+    expect(columnOwnTeam(fabled.columns[0], 0)).toBe('fabled')
+
+    const [tb] = buildTokenInventory([official('scapegoat')])
+    expect(columnOwnTeam(tb.columns[3], 3)).toBe('traveller')
   })
 })

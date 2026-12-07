@@ -57,6 +57,27 @@ const TEAM_COLUMN: Record<Team, number> = {
   [Team.Loric]: 1,
 }
 
+/** The team each column is for, which the section heads once for all sources */
+export const TOKEN_COLUMN_TEAMS = [
+  Team.Townsfolk,
+  Team.Outsider,
+  Team.Minion,
+  Team.Demon,
+] as const
+
+/**
+ * The team a column needs to name itself, when it starts with a team other
+ * than the one the section's header gives it: a source's Fabled, or its
+ * Travellers when it has no Demons. Null when the header already says it.
+ */
+export const columnOwnTeam = (
+  column: CharacterTokens[],
+  index: number,
+): Team | null => {
+  const team = column[0]?.role.team as Team | undefined
+  return team && team !== TOKEN_COLUMN_TEAMS[index] ? team : null
+}
+
 /** The teams in the order the sheet shows them */
 const TEAM_ORDER = Object.keys(TEAM_COLUMN) as Team[]
 
